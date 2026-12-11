@@ -41,7 +41,7 @@ export const APPLICATIONS: ApplicationItem[] = [
     rating: 5.0,
     reviewsCount: "2,400+ active stores",
     platformBadge: "Commerce Engine",
-    previewImage: "/assets/images/products/prostack-1-landing.jpg",
+    previewImage: "/assets/images/products/prostack-card.jpg",
     screenshots: [
       "/assets/images/products/prostack-1-landing.jpg",
       "/assets/images/products/prostack-2-dashboard.png",

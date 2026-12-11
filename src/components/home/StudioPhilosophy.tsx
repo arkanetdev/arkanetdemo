@@ -51,11 +51,11 @@ export const StudioPhilosophy: React.FC<StudioPhilosophyProps> = () => {
           <div className="lg:col-span-6 w-full flex justify-end">
             <div className="relative aspect-[16/10.5] w-full rounded-[4px] overflow-hidden border border-slate-200/80 bg-white shadow-sm">
               <img
-                src="https://images.pexels.com/photos/3182834/pexels-photo-3182834.jpeg"
-                alt="People in creative office workspace"
+                src="/assets/images/home-next-generation.jpg"
+                alt="Arkanet team collaborating in a Dubai office"
                 loading="lazy"
                 decoding="async"
-                className="w-full h-full object-cover object-[center_25%]"
+                className="w-full h-full object-cover object-center"
               />
             </div>
           </div>

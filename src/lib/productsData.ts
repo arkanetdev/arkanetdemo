@@ -55,7 +55,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
       avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop",
     },
     logo: "/assets/images/prostack-logo-navy.png",
-    previewImage: "/assets/images/products/prostack-1-landing.jpg",
+    previewImage: "/assets/images/products/prostack-card.jpg",
     screenshots: [
       "/assets/images/products/prostack-1-landing.jpg",
       "/assets/images/products/prostack-2-dashboard.png",

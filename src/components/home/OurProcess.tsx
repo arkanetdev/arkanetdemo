@@ -110,7 +110,7 @@ const ProcessCard: React.FC<{ step: ProcessStep; index: number; total: number }>
 
           {/* Title & Description (Exact 18 words each) */}
           <div className="space-y-2 sm:space-y-3">
-            <h3 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading text-[#202B61] tracking-tight">
+            <h3 className="process-card-title text-[#202B61]">
               {step.title}
             </h3>
             <p className="section-desc max-w-xl lg:max-w-2xl">

@@ -1,5 +1,5 @@
 IMAGES STILL NEEDED — ARKANET CAPABILITY PAGES
-Total: 50 images
+Total: 45 images
 
 HOW TO NAME YOUR FILES: save each image with the name shown in [brackets],
 for example  website-1.png . Then I can place every image automatically.
@@ -11,14 +11,7 @@ Photorealistic editorial photography, modern Dubai tech office, deep navy blue (
 
 ============================================================
 
-PART A — FEATURE IMAGES FOR 6 MENU CAPABILITIES (30 images)
-
-MULTILINGUAL AI SOLUTIONS
-[multilingual-ai-1] Bidirectional RTL layout & multilingual web — A designer compares the same elegant app on two tablets, one in English and one mirrored in Arabic right-to-left layout (script shapes blurred, not readable). Polished, global.
-[multilingual-ai-2] Multilingual NLP & localized language models — A linguist and an engineer review a screen showing text in several scripts (Latin, Arabic, Devanagari — blurred, not readable) being analysed and tagged. Thoughtful, diverse team.
-[multilingual-ai-3] Multilingual voice & chatbot agents — A customer speaks into a smartphone while a voice assistant waveform appears, small language bubbles switching between languages around it. Natural, inclusive.
-[multilingual-ai-4] Embedded font & script rendering — Close-up of a high-resolution screen showing beautifully rendered Arabic and English typography side by side, a typographer's loupe on the desk. Crafted, precise.
-[multilingual-ai-5] Showcase: Regional AI built for genuine fluency — Wide cinematic shot of a diverse team in a Dubai office, a large screen showing the same AI assistant conversing in multiple languages, the city skyline behind. Navy and warm red accents.
+PART A — FEATURE IMAGES FOR 5 MENU CAPABILITIES (25 images)
 
 DATA ENGINEERING
 [data-engineering-1] ETL & ELT data pipelines — A data engineer views a pipeline diagram on a wide monitor showing data flowing from many app icons into one central database, each step with a green status. Organised, technical.

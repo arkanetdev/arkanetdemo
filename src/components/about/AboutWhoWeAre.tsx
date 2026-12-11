@@ -7,93 +7,76 @@ const STATS = [
   {
     number: "15+",
     label: "Years of Experience",
-    detail: "Over 15 years of technology innovation, digital architecture, and scalable software solutions.",
+    detail: "Technology innovation, digital architecture and scalable software.",
   },
   {
     number: "Dubai",
     label: "Global Headquarters",
-    detail: "Headquartered in Business Bay, Dubai, delivering enterprise digital systems across the UAE and globally.",
+    detail: "Business Bay, Dubai, delivering across the UAE and globally.",
   },
   {
     number: "100%",
     label: "In-House Engineering",
-    detail: "Zero third-party contracting with one unified in-house team owning your entire codebase.",
+    detail: "No third-party contracting. One team owns your entire codebase.",
   },
   {
     number: "5+",
-    label: "Key Industry Verticals",
-    detail: "Delivering solutions across hospitality, IT, eCommerce, government, and business services.",
+    label: "Industry Verticals",
+    detail: "Hospitality, IT, eCommerce, government and business services.",
   },
 ];
 
+/**
+ * About → "Who we are"
+ * Designed to fill exactly one screen: copy on the left, 2×2 stat cards on the right.
+ */
 export function AboutWhoWeAre() {
   return (
     <section
       id="about-story"
-      className="w-full py-16 sm:py-20 lg:py-24 px-4 sm:px-8 lg:px-12 bg-[#151E48] text-white border-t border-[#253272] border-b border-[#253272] text-left select-none overflow-hidden font-sans scroll-mt-28 sm:scroll-mt-36"
+      className="relative w-full min-h-[100dvh] flex items-center bg-[#151E48] text-white text-left select-none overflow-hidden font-sans scroll-mt-28 sm:scroll-mt-36"
     >
-      <div className="max-w-[1400px] mx-auto space-y-12 sm:space-y-14">
-        {/* Headline + Perfectly Aligned 2-Column Body Narrative */}
-        <div className="space-y-6 sm:space-y-8">
-          <h2 className="section-h2 text-white !text-white leading-[1.22] tracking-tight max-w-4xl">
+      <div className="relative max-w-[1400px] w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-16 items-center">
+        {/* ── LEFT: story ── */}
+        <div className="lg:col-span-6 space-y-4 sm:space-y-6">
+          <p className="uppercase text-white/60 font-bold tracking-[0.22em]">Who we are</p>
+
+          <h2 className="text-white !text-white">
             A passionate team of tech enthusiasts, creatives, and problem solvers
           </h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-14 font-sans text-sm sm:text-[15px] lg:text-base text-slate-200 leading-[1.65] font-normal">
-            <div>
-              <p>
-                Arkanet Technologies is a Dubai-based enterprise digital innovation and technology company. Combining high-touch technology governance with deep engineering expertise, we turn strategic business vision into scalable digital systems. From bespoke web and mobile platforms to applied AI pipelines, we deliver end-to-end enterprise software solutions.
-              </p>
-            </div>
+          <p className="text-white/80">
+            Arkanet Technologies is a Dubai-based digital innovation company. We combine close technology
+            governance with deep engineering to turn business vision into scalable systems, from bespoke
+            web and mobile platforms to applied AI.
+          </p>
 
-            <div>
-              <p>
-                Our mission is to empower businesses with innovative digital solutions that drive measurable success. Built on over 15 years of market expertise and dedicated engineering centers, our unified in-house team provides agile delivery, transparent sprint reporting, and ongoing support to ensure your technology scales seamlessly from day one.
-              </p>
-            </div>
-          </div>
+          <blockquote>
+            <p className="text-white/80">
+              Our mission: empower businesses with digital solutions that drive measurable success, through
+              agile delivery, transparent sprint reporting and support that lasts beyond launch.
+            </p>
+          </blockquote>
         </div>
 
-        {/* 4 Stats Grid: Connected directly in dark navy with refined, noticeably reduced font sizes */}
-        <div className="pt-8 sm:pt-10 border-t border-[#253272]">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 -mx-4 sm:-mx-6 lg:-mx-8 gap-y-7 items-stretch w-full">
-            {STATS.map((stat, idx) => (
-              <motion.div
-                key={stat.label}
-                initial={{ opacity: 0, y: 12 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{
-                  duration: 0.4,
-                  delay: idx * 0.06,
-                  ease: [0.16, 1, 0.3, 1],
-                }}
-                className={`flex flex-col justify-between h-full text-left px-4 sm:px-6 lg:px-8 transition-all duration-200 ${
-                  idx < 3 ? "lg:border-r lg:border-[#253272]" : "lg:border-r-0"
-                } ${
-                  idx % 2 === 0
-                    ? "sm:border-r sm:border-[#253272]"
-                    : "sm:border-r-0"
-                } ${
-                  idx < 3 ? "border-b border-[#253272] pb-5 sm:border-b-0 sm:pb-0" : ""
-                }`}
-              >
-                <div className="space-y-1">
-                  <div className="font-heading font-extrabold text-2xl sm:text-3xl text-white tracking-tight leading-tight">
-                    {stat.number}
-                  </div>
-                  <h3 className="font-heading font-bold text-xs sm:text-sm text-white leading-snug">
-                    {stat.label}
-                  </h3>
-                </div>
-                <div className="pt-1.5">
-                  <p className="font-sans text-xs sm:text-[12.5px] text-slate-300/85 font-normal leading-[1.6]">
-                    {stat.detail}
-                  </p>
-                </div>
-              </motion.div>
-            ))}
-          </div>
+        {/* ── RIGHT: 2×2 stats, plain text ── */}
+        <div className="lg:col-span-6 grid grid-cols-2 gap-x-8 sm:gap-x-12 gap-y-7 sm:gap-y-10">
+          {STATS.map((stat, idx) => (
+            <motion.div
+              key={stat.label}
+              initial={{ opacity: 0, y: 12 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.4, delay: idx * 0.06, ease: [0.16, 1, 0.3, 1] }}
+              className="flex flex-col border-t border-white/20 pt-4 sm:pt-5"
+            >
+              <div className="font-extrabold text-white tracking-tight leading-none text-[clamp(1.75rem,3vw,2.75rem)]">
+                {stat.number}
+              </div>
+              <h3 className="mt-2 sm:mt-3 text-white !text-white">{stat.label}</h3>
+              <p className="mt-1 text-white/65 hidden sm:block">{stat.detail}</p>
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>

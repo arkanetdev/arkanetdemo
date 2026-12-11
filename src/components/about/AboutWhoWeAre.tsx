@@ -28,19 +28,17 @@ const STATS = [
 
 /**
  * About → "Who we are"
- * Designed to fill exactly one screen: copy on the left, 2×2 stat cards on the right.
+ * Same height rules as the home "Digital Innovation Company" section: copy left, four stats right.
  */
 export function AboutWhoWeAre() {
   return (
     <section
       id="about-story"
-      className="relative w-full min-h-[100dvh] flex items-center bg-[#151E48] text-white text-left select-none overflow-hidden font-sans scroll-mt-28 sm:scroll-mt-36"
+      className="relative w-full bg-[#151E48] text-white text-left select-none border-t border-b border-[#253272] overflow-hidden font-sans antialiased scroll-mt-28 sm:scroll-mt-36"
     >
       <div className="relative max-w-[1400px] w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-16 items-center">
         {/* ── LEFT: story ── */}
         <div className="lg:col-span-6 space-y-4 sm:space-y-6">
-          <p className="uppercase text-white/60 font-bold tracking-[0.22em]">Who we are</p>
-
           <h2 className="text-white !text-white">
             A passionate team of tech enthusiasts, creatives, and problem solvers
           </h2>

@@ -1,5 +1,5 @@
 IMAGES STILL NEEDED — ARKANET CAPABILITY PAGES
-Total: 45 images
+Total: 40 images
 
 HOW TO NAME YOUR FILES: save each image with the name shown in [brackets],
 for example  website-1.png . Then I can place every image automatically.
@@ -11,14 +11,7 @@ Photorealistic editorial photography, modern Dubai tech office, deep navy blue (
 
 ============================================================
 
-PART A — FEATURE IMAGES FOR 5 MENU CAPABILITIES (25 images)
-
-DATA ENGINEERING
-[data-engineering-1] ETL & ELT data pipelines — A data engineer views a pipeline diagram on a wide monitor showing data flowing from many app icons into one central database, each step with a green status. Organised, technical.
-[data-engineering-2] Data warehouse & lakehouse architecture — A server room aisle with glowing racks, and in the foreground an architect's tablet showing a layered data warehouse schema. Powerful, structured.
-[data-engineering-3] Data cleansing & quality monitoring — A monitor shows messy duplicate records on one side transforming into a clean, validated table on the other, with a data-quality score at 99%. Precise, satisfying.
-[data-engineering-4] BI dashboards & real-time streaming — An executive in a glass office reviews a live KPI dashboard on a large screen with real-time charts updating. Clear, confident decision-making.
-[data-engineering-5] Showcase: Data engineering & analytics architecture — Wide cinematic shot of a modern analytics hub, a large central screen showing data streams merging into one unified dashboard, analysts at desks below. Navy tones with soft red accents.
+PART A — FEATURE IMAGES FOR 4 MENU CAPABILITIES (20 images)
 
 VOICE AI & IVR SYSTEMS
 [voice-ai-1] Conversational IVR with natural speech — A customer at home speaks naturally on a smartphone, a subtle sound-wave graphic glowing near the phone, relaxed expression as they get an instant answer. Warm, easy.

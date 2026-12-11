@@ -1,19 +1,12 @@
 NEW IMAGE PROMPTS — ARKANET CAPABILITY PAGES
-Total: 35 images
+Total: 30 images
 
 Every prompt is complete: copy the whole line after the file name and paste it.
 Save each image with the file name in [brackets], e.g. cloud-devops-1.png
 
 ======================================================================
 
-PART A — FEATURE IMAGES, 3 MENU CAPABILITIES (15 images)
-
-DIGITAL MARKETING
-[digital-marketing-1] A performance marketer at a laptop showing an ad campaign dashboard with cost-per-lead falling and conversions rising, a phone beside it showing a social ad in a feed. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[digital-marketing-2] Two monitors side by side showing version A and version B of a landing page, the winner marked with a green upward arrow, a marketer pointing at it. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[digital-marketing-3] A laptop showing a visual email automation flow branching into welcome, nurture and re-engagement paths, a phone beside it with a clean newsletter in an inbox. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[digital-marketing-4] An analyst reviewing a marketing attribution dashboard linking ad, website, email and purchase steps, a return-on-ad-spend figure highlighted in green. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[digital-marketing-5] A marketing team in a glass meeting room reviewing a sales funnel and a rising revenue line on the main screen, the Dubai skyline behind. Photorealistic cinematic photo, 16:9 wide, modern Dubai tech environment, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+PART A — FEATURE IMAGES, 2 MENU CAPABILITIES (10 images)
 
 BUSINESS PROCESS AUTOMATION
 [business-automation-1] A consultant and an operations manager mapping a business process on a whiteboard with boxes, arrows and handoff points, a stack of printed spreadsheets on the table. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.

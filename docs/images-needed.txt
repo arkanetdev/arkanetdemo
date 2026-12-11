@@ -1,5 +1,5 @@
 IMAGES STILL NEEDED — ARKANET CAPABILITY PAGES
-Total: 35 images
+Total: 30 images
 
 HOW TO NAME YOUR FILES: save each image with the name shown in [brackets],
 for example  website-1.png . Then I can place every image automatically.
@@ -11,14 +11,7 @@ Photorealistic editorial photography, modern Dubai tech office, deep navy blue (
 
 ============================================================
 
-PART A — FEATURE IMAGES FOR 3 MENU CAPABILITIES (15 images)
-
-DIGITAL MARKETING
-[digital-marketing-1] Paid search & social performance ads — A performance marketer's laptop shows an ad campaign dashboard with cost-per-lead dropping and conversions rising; a phone beside it shows a social ad in a feed. Data-driven, late-afternoon light.
-[digital-marketing-2] Landing page conversion tuning — Two monitors show version A and B of a landing page, the winner marked with a green upward conversion indicator, a marketer pointing at it. Analytical, collaborative.
-[digital-marketing-3] Email marketing & lifecycle automation — A laptop shows a visual email automation flow branching into welcome, nurture and re-engagement paths; a phone shows a clean newsletter in an inbox. Organised, calm.
-[digital-marketing-4] Attribution & performance analytics — An analyst reviews an attribution dashboard linking ad, website, email and purchase touchpoints, a return-on-ad-spend figure highlighted green. Precise, insightful.
-[digital-marketing-5] Showcase: Marketing tied to revenue — Wide cinematic shot of a marketing team in a glass meeting room reviewing a sales funnel and a rising revenue line on the main screen, Dubai skyline behind. Confident.
+PART A — FEATURE IMAGES FOR 2 MENU CAPABILITIES (10 images)
 
 BUSINESS PROCESS AUTOMATION
 [business-automation-1] Workflow mapping before any build — A consultant and an operations manager map a business process on a whiteboard with boxes, arrows and handoff points, a stack of printed spreadsheets on the table. Investigative, collaborative.

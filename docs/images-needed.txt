@@ -1,5 +1,5 @@
 IMAGES STILL NEEDED — ARKANET CAPABILITY PAGES
-Total: 55 images
+Total: 50 images
 
 HOW TO NAME YOUR FILES: save each image with the name shown in [brackets],
 for example  website-1.png . Then I can place every image automatically.
@@ -11,14 +11,7 @@ Photorealistic editorial photography, modern Dubai tech office, deep navy blue (
 
 ============================================================
 
-PART A — FEATURE IMAGES FOR 7 MENU CAPABILITIES (35 images)
-
-CONVERSATIONAL AI & AGENTS
-[conversational-ai-1] Retrieval-augmented AI grounded in your data — An employee asks a question to an AI assistant on a laptop; the chat answer appears with small source cards from company documents beside it. Bright office, trustworthy and helpful.
-[conversational-ai-2] Action-oriented autonomous agents — A smartphone chat shows an AI assistant confirming a booked appointment with a calendar card and a green tick, a person smiling at the result in a café. Effortless, helpful.
-[conversational-ai-3] WhatsApp, web & omnichannel deployment — A laptop showing a website chat widget and a phone showing a WhatsApp-style chat side by side, the same conversation continuing across both. Seamless, connected.
-[conversational-ai-4] Analytics, guardrails & continuous tuning — A product manager reviews a conversation analytics dashboard: sentiment chart, resolved-rate gauge and top questions list. Insightful, in control.
-[conversational-ai-5] Showcase: LLM agents grounded in your systems — Wide cinematic shot of a modern customer experience centre, a large screen showing an AI agent handling many conversations at once linked to inventory, booking and CRM icons, staff overseeing calmly.
+PART A — FEATURE IMAGES FOR 6 MENU CAPABILITIES (30 images)
 
 MULTILINGUAL AI SOLUTIONS
 [multilingual-ai-1] Bidirectional RTL layout & multilingual web — A designer compares the same elegant app on two tablets, one in English and one mirrored in Arabic right-to-left layout (script shapes blurred, not readable). Polished, global.

@@ -1,0 +1,13 @@
+DATA ENGINEERING — 5 IMAGE PROMPTS
+
+Copy everything after the file name and paste it. Save each image with the name in [brackets].
+
+[data-engineering-1] A data engineer at a wide monitor showing a pipeline diagram with many app icons flowing into one central database, every step marked with a green status dot. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+
+[data-engineering-2] A glowing server-room aisle in the background and, in sharp focus in front, an architect's tablet showing a layered data warehouse schema. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+
+[data-engineering-3] A monitor split in two: messy duplicate records on the left transforming into a clean validated table on the right, a 99% data-quality badge on top. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+
+[data-engineering-4] An executive in a glass office reviewing a live KPI dashboard on a large wall screen with real-time charts updating. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+
+[data-engineering-5] A modern analytics hub, a large central screen showing streams of data merging into one unified dashboard, analysts working at desks below. Photorealistic cinematic photo, 16:9 wide, modern Dubai tech environment, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.

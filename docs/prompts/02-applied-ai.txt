@@ -1,0 +1,13 @@
+APPLIED AI & ML — 5 IMAGE PROMPTS
+
+Copy everything after the file name and paste it. Save each image with the name in [brackets].
+
+[applied-ai-1] A data scientist at a large monitor reviewing a demand forecast chart with a shaded prediction band stretching into the future and one highlighted risk spike. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+
+[applied-ai-2] A shopper on a sofa scrolling a phone app with a personalised product carousel, a softly blurred laptop behind showing recommendation analytics. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+
+[applied-ai-3] A desk scanner reading a printed invoice while the monitor beside it shows the document with highlighted fields flowing neatly into a structured table. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+
+[applied-ai-4] An ML engineer watching a model accuracy chart over time, a drift warning followed by an automatic retraining job finishing with a green tick. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+
+[applied-ai-5] An AI team in a modern lab-office, a large screen showing a glowing neural-network visual next to clear business result charts, engineers discussing it. Photorealistic cinematic photo, 16:9 wide, modern Dubai tech environment, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.

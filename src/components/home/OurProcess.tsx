@@ -22,7 +22,7 @@ const PROCESS_STEPS: ProcessStep[] = [
     stepNumber: "01",
     title: "Understand",
     body: "We listen closely to your commercial objectives, technical constraints, and key user outcomes before writing any line of code.",
-    image: "/assets/images/undestand.webp",
+    image: "/assets/images/process-understand.jpg",
     deliverables: [
       "Goals & Scope Baseline",
       "Technical Architecture",
@@ -34,8 +34,7 @@ const PROCESS_STEPS: ProcessStep[] = [
     stepNumber: "02",
     title: "Architect",
     body: "We translate your goals into a definitive technical roadmap with scope, component hierarchy, and systems architecture decisions made upfront.",
-    image:
-      "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=900&auto=format&fit=crop",
+    image: "/assets/images/process-architect.jpg",
     deliverables: [
       "Interactive Wireframes",
       "System Specifications",
@@ -47,8 +46,7 @@ const PROCESS_STEPS: ProcessStep[] = [
     stepNumber: "03",
     title: "Deliver",
     body: "Our engineering team executes with transparent two-week sprints, continuous integration, and rigorous automated quality assurance.",
-    image:
-      "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=900&auto=format&fit=crop",
+    image: "/assets/images/process-deliver.jpg",
     deliverables: [
       "Live Preview Builds",
       "Automated QA Testing",
@@ -60,8 +58,7 @@ const PROCESS_STEPS: ProcessStep[] = [
     stepNumber: "04",
     title: "Sustain",
     body: "Delivery begins the partnership through continuous monitoring, proactive maintenance, and ongoing optimization.",
-    image:
-      "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?q=80&w=900&auto=format&fit=crop",
+    image: "/assets/images/process-sustain.jpg",
     deliverables: [
       "24/7 Live Monitoring",
       "Infrastructure Scale",

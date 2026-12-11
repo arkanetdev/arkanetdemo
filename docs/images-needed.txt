@@ -1,5 +1,5 @@
 IMAGES STILL NEEDED — ARKANET CAPABILITY PAGES
-Total: 25 images
+Total: 20 images
 
 HOW TO NAME YOUR FILES: save each image with the name shown in [brackets],
 for example  website-1.png . Then I can place every image automatically.
@@ -12,13 +12,6 @@ Photorealistic editorial photography, modern Dubai tech office, deep navy blue (
 ============================================================
 
 PART A — FEATURE IMAGES FOR 1 MENU CAPABILITY (5 images)
-
-WHATSAPP COMMERCE
-[whatsapp-commerce-1] WhatsApp Business API & verified setup — A customer-support team of three, each at a laptop handling chats from one shared business messaging inbox, a verified badge icon on screen (no real logos). Busy but organised.
-[whatsapp-commerce-2] In-chat product catalogues & payment links — Close-up of a smartphone chat showing a swipeable product carousel and a "pay now" button, a shopper's thumb about to tap. A shopping bag beside. Convenient, modern.
-[whatsapp-commerce-3] Automated order confirmation & delivery updates — A phone shows an order-confirmed message followed by a delivery-tracking update, while a courier hands a parcel to a smiling customer at the door in the background.
-[whatsapp-commerce-4] Instagram DM & broadcast marketing — A social media manager at a desk with a phone showing a DM sales conversation and a laptop showing a broadcast campaign being sent to a customer list. Energetic, social.
-[whatsapp-commerce-5] Showcase: WhatsApp & social commerce automation engine — Wide cinematic shot: a phone in the centre with a chat conversation, surrounded by glowing icons for catalogue, payment, delivery and social channels, connected by soft light lines. Navy background with red accents.
 
 ============================================================
 

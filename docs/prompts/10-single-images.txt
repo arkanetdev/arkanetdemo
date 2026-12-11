@@ -1,0 +1,11 @@
+4 SINGLE MISSING IMAGES — one each for Brand Identity, HR, Event Ticketing, Maintenance
+
+Copy everything after the file name and paste it. Save each image with the name in [brackets].
+
+[brand-packaging] A set of branded product packaging — boxes, a shopping bag, business cards and a coffee cup — arranged on a clean surface in one navy-and-white design, a blurred retail display stand behind. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+
+[hr-biometric] An employee in business attire looking into a sleek wall-mounted face-recognition terminal at a modern office entrance, the screen showing a green confirmation tick, glass turnstiles blurred behind. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+
+[event-badge-kiosk] An attendee at a self-service kiosk in a bright convention-centre lobby picking up a freshly printed name badge while the touchscreen shows a welcome confirmation, other kiosks and guests behind. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+
+[maintenance-security] A security engineer reviewing a vulnerability scan dashboard where red severity bars turn green as patches apply, a glowing shield icon on screen and a terminal with update progress bars beside it. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.

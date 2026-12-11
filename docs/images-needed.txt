@@ -1,5 +1,5 @@
 IMAGES STILL NEEDED — ARKANET CAPABILITY PAGES
-Total: 30 images
+Total: 25 images
 
 HOW TO NAME YOUR FILES: save each image with the name shown in [brackets],
 for example  website-1.png . Then I can place every image automatically.
@@ -11,14 +11,7 @@ Photorealistic editorial photography, modern Dubai tech office, deep navy blue (
 
 ============================================================
 
-PART A — FEATURE IMAGES FOR 2 MENU CAPABILITIES (10 images)
-
-BUSINESS PROCESS AUTOMATION
-[business-automation-1] Workflow mapping before any build — A consultant and an operations manager map a business process on a whiteboard with boxes, arrows and handoff points, a stack of printed spreadsheets on the table. Investigative, collaborative.
-[business-automation-2] Built into the tools you already use — A laptop shows a familiar CRM and email side by side with a small automation panel quietly moving data between them, green ticks appearing. Seamless, no disruption.
-[business-automation-3] Freeing your team for real work — A relaxed team member closes a laptop full of spreadsheets and joins a creative brainstorm with colleagues, the screen behind showing automated tasks completed. Uplifting, human.
-[business-automation-4] Long-term partnership & support — An automation specialist and a client review an expanded workflow diagram together on a large screen during a friendly follow-up meeting. Trusting, ongoing partnership.
-[business-automation-5] Showcase: Automation built around your actual workflow — Wide cinematic shot of a modern office where subtle glowing lines connect desks, laptops and systems into one smooth automated flow, the team working calmly. Navy and red accents.
+PART A — FEATURE IMAGES FOR 1 MENU CAPABILITY (5 images)
 
 WHATSAPP COMMERCE
 [whatsapp-commerce-1] WhatsApp Business API & verified setup — A customer-support team of three, each at a laptop handling chats from one shared business messaging inbox, a verified badge icon on screen (no real logos). Busy but organised.

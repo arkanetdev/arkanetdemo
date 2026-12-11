@@ -1,5 +1,5 @@
 IMAGES STILL NEEDED — ARKANET CAPABILITY PAGES
-Total: 20 images
+Total: 4 images
 
 HOW TO NAME YOUR FILES: save each image with the name shown in [brackets],
 for example  website-1.png . Then I can place every image automatically.
@@ -32,23 +32,7 @@ STYLE LINE — add to the end of every BACKGROUND prompt:
 Photorealistic wide cinematic photograph, 16:9, main subject placed on the right half of the frame, left 40% of the frame bright, soft and uncluttered (plain light wall or soft-focus space), modern Dubai tech environment, deep navy blue (#202B61) and white palette with subtle warm red accent light, soft natural light, shallow depth of field, premium and calm, no visible text, no logos, no watermarks.
 
 ENGINEERING
-[bg-website] Website Development — On the right, a large monitor and a laptop show a sleek, fast-loading corporate website in navy and white on a clean designer desk; a developer's hands rest on the keyboard.
-[bg-mobile-app] Mobile App Development — On the right, several smartphones on stands show the same modern app on iPhone and Android, with a developer holding one up to test it.
-[bg-saas] SaaS Product Dev — On the right, a wide monitor shows a clean software dashboard with charts and a customer list, a team softly blurred in a bright startup office behind.
-[bg-ecommerce] E-Commerce & Shopify — On the right, a smartphone and laptop show a stylish online store, with neatly packed branded shopping bags and parcels on the desk beside them.
-[bg-portal] Portal Development — On the right, a laptop shows a secure client portal with status cards and documents, a small glowing lock icon on screen, in a refined office.
-[bg-cloud-devops] Cloud & DevOps — On the right, a modern data-centre aisle of glowing server racks in navy light with soft red accents, an engineer with a tablet in the distance.
 
 ARTIFICIAL INTELLIGENCE
-[bg-applied-ai] Applied AI & ML — On the right, a large screen shows a softly glowing neural-network visual flowing into clean prediction charts, a data scientist looking at it.
-[bg-conversational-ai] Conversational AI & Agents — On the right, a smartphone and laptop show an AI chat assistant conversation, soft glowing message bubbles floating subtly around the devices.
-[bg-multilingual-ai] Multilingual AI Solutions — On the right, a tablet and phone show the same assistant in different scripts (blurred, unreadable), soft glowing speech bubbles in several colours around them.
-[bg-data-engineering] Data Engineering — On the right, flowing streams of light data lines merge into a glowing central dashboard screen, with server racks softly blurred behind.
-[bg-voice-ai] Voice AI & IVR Systems — On the right, a person speaks into a smartphone while a soft glowing sound-wave visual flows out from the phone into the room.
 
 DESIGN & GROWTH
-[bg-uiux] UI/UX & Graphic Design — On the right, a designer's desk with a large screen showing app interfaces, a drawing tablet with stylus, and colour swatch cards fanned out.
-[bg-digital-marketing] Digital Marketing — On the right, a monitor shows a rising campaign performance chart and a funnel, with a phone showing a social ad, in a bright marketing studio.
-[bg-business-automation] Business Process Automation — On the right, connected desks and laptops linked by subtle glowing lines forming one smooth automated workflow, a calm team working in the background.
-[bg-whatsapp-commerce] WhatsApp Commerce — On the right, a hand holds a smartphone with a chat showing a product carousel and a pay button, small parcels and a shopping bag beside it.
-[bg-erp] ERP & Business Systems — On the right, an executive dashboard screen shows finance, inventory and sales panels together, a warehouse shelf softly visible through a glass wall behind.

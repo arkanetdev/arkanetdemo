@@ -118,7 +118,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 1.2 Web Design & Development
   "website-development": {
     slug: "website-development",
-    bgImage: "/assets/images/capabilities/web-development-hero-code-bg.jpg",
+    bgImage: "/assets/images/capabilities/website-development-hero-bg.jpg",
     badge: "WEBSITE DEVELOPMENT",
     title: "Websites engineered to",
     highlightText: "convert, not just impress",
@@ -190,7 +190,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 1.3 Mobile App Development
   "mobile-app-development": {
     slug: "mobile-app-development",
-    bgImage: "/assets/images/App-development-three.webp",
+    bgImage: "/assets/images/capabilities/mobile-app-development-hero-bg.jpg",
     badge: "MOBILE APP DEVELOPMENT",
     title: "Apps people actually",
     highlightText: "keep on their phones",
@@ -262,7 +262,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 1.4 SaaS Product Development
   "saas-product-development": {
     slug: "saas-product-development",
-    bgImage: "/assets/images/prostack-hero-bg.jpg",
+    bgImage: "/assets/images/capabilities/saas-product-development-hero-bg.jpg",
     badge: "SAAS PRODUCT DEVELOPMENT",
     title: "Multi-tenant platforms",
     highlightText: "built to scale",
@@ -334,7 +334,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 1.5 E-Commerce & Shopify Development
   "ecommerce-shopify-development": {
     slug: "ecommerce-shopify-development",
-    bgImage: "/assets/images/capabilities/ecom-shopify-hero-bg.png",
+    bgImage: "/assets/images/capabilities/ecommerce-shopify-development-hero-bg.jpg",
     badge: "E-COMMERCE & SHOPIFY DEVELOPMENT",
     title: "Storefronts engineered",
     highlightText: "to generate revenue",
@@ -478,7 +478,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 1.7 Custom Portals
   "custom-portals": {
     slug: "custom-portals",
-    bgImage: "/assets/images/capabilities/enterprise-holographic-flow.png",
+    bgImage: "/assets/images/capabilities/custom-portals-hero-bg.jpg",
     badge: "ENTERPRISE PORTALS",
     title: "Give every stakeholder",
     highlightText: "their own front door",
@@ -622,7 +622,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 1.9 Cloud, DevOps & Hosting
   "cloud-devops-hosting": {
     slug: "cloud-devops-hosting",
-    bgImage: "/assets/images/capabilities/soc-monitoring-video-wall.png",
+    bgImage: "/assets/images/capabilities/cloud-devops-hosting-hero-bg.jpg",
     badge: "CLOUD & DEVOPS ENGINEERING",
     title: "Infrastructure that stays up,",
     highlightText: "whatever the traffic",
@@ -843,7 +843,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 2.2 Conversational AI & Agents
   "ai-chatbot-automation": {
     slug: "ai-chatbot-automation",
-    bgImage: "/assets/images/ai-chat-bots.jpg",
+    bgImage: "/assets/images/capabilities/ai-chatbot-automation-hero-bg.jpg",
     badge: "CONVERSATIONAL AI & AGENTS",
     title: "Agents that act,",
     highlightText: "not just answer",
@@ -1131,7 +1131,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 2.6 Multilingual AI Solutions
   "multilingual-ai-solutions": {
     slug: "multilingual-ai-solutions",
-    bgImage: "/assets/images/capabilities/ai-neural-network-mesh.png",
+    bgImage: "/assets/images/capabilities/multilingual-ai-solutions-hero-bg.jpg",
     badge: "MULTILINGUAL AI SOLUTIONS",
     title: "Global languages & beyond,",
     highlightText: "done with true cultural fluency",
@@ -1203,7 +1203,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 2.7 Data Engineering
   "data-engineering": {
     slug: "data-engineering",
-    bgImage: "/assets/images/capabilities/datacenter-lab-engineer.png",
+    bgImage: "/assets/images/capabilities/data-engineering-hero-bg.jpg",
     badge: "DATA ENGINEERING & DATA SCIENCE",
     title: "Turn messy data into",
     highlightText: "answers you can trust",
@@ -1275,7 +1275,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 2.8 Voice AI & IVR Systems
   "voice-ai-ivr-systems": {
     slug: "voice-ai-ivr-systems",
-    bgImage: "/assets/images/capabilities/performance-waveform-latency.png",
+    bgImage: "/assets/images/capabilities/voice-ai-ivr-systems-hero-bg.jpg",
     badge: "VOICE AI & IVR SYSTEMS",
     title: "Phone support without",
     highlightText: "the hold music",
@@ -1352,7 +1352,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 3.1 Business Process Automation
   "business-automation": {
     slug: "business-automation",
-    bgImage: "/assets/images/capabilities/scada-industrial-iot-twin.png",
+    bgImage: "/assets/images/capabilities/business-automation-hero-bg.jpg",
     badge: "BUSINESS AUTOMATION",
     title: "We map the manual work",
     highlightText: "Then we make it disappear",
@@ -1496,7 +1496,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 3.3 WhatsApp & Social Commerce Automation
   "whatsapp-social-commerce-automation": {
     slug: "whatsapp-social-commerce-automation",
-    bgImage: "/assets/images/capabilities/remote-team-video-meeting.png",
+    bgImage: "/assets/images/capabilities/whatsapp-social-commerce-automation-hero-bg.jpg",
     badge: "WHATSAPP & SOCIAL COMMERCE",
     title: "Sell and serve where your",
     highlightText: "customers already are",
@@ -1789,7 +1789,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 4.4 ERP & Business Management Systems
   "erp-business-management": {
     slug: "erp-business-management",
-    bgImage: "/assets/images/capabilities/fintech-trading-screens.png",
+    bgImage: "/assets/images/capabilities/erp-business-management-hero-bg.jpg",
     badge: "ERP & BUSINESS MANAGEMENT",
     title: "One unified system for",
     highlightText: "your entire operation",
@@ -2010,7 +2010,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 5.1 UI/UX & Graphic Design
   "graphic-design": {
     slug: "graphic-design",
-    bgImage: "/assets/images/work-hero-studio.jpg",
+    bgImage: "/assets/images/capabilities/graphic-design-hero-bg.jpg",
     badge: "UI/UX & GRAPHIC DESIGN",
     title: "Interfaces people understand",
     highlightText: "instantly, without a manual",
@@ -2154,7 +2154,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
   // 5.3 Digital Marketing
   "digital-marketing": {
     slug: "digital-marketing",
-    bgImage: "/assets/images/digital-marketing-one.jpg",
+    bgImage: "/assets/images/capabilities/digital-marketing-hero-bg.jpg",
     badge: "DIGITAL MARKETING",
     title: "Marketing that grows",
     highlightText: "your revenue, not your reports",

@@ -397,3 +397,22 @@ main p[class*="uppercase"], footer p[class*="uppercase"] {
   font-size: var(--fs-small) !important;
   line-height: 1.4 !important;
 }
+
+/* Capability hero background: image melts into the white page on every edge
+   (left fade is long and eased; top/bottom/right fades are short) */
+.hero-bg-blend {
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, rgba(0,0,0,0.08) 18%, rgba(0,0,0,0.35) 32%, rgba(0,0,0,0.75) 46%, #000 60%, #000 94%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 12%, #000 82%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent 0%, rgba(0,0,0,0.08) 18%, rgba(0,0,0,0.35) 32%, rgba(0,0,0,0.75) 46%, #000 60%, #000 94%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 12%, #000 82%, transparent 100%);
+  mask-composite: intersect;
+}
+@media (max-width: 1023px) {
+  .hero-bg-blend {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 15%, #000 80%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 15%, #000 80%, transparent 100%);
+  }
+}

@@ -50,15 +50,15 @@ export default function CapabilityDetailPage() {
                 <img
                   src={heroBg}
                   alt={`${data.title} Background Showcase`}
-                  className="w-full h-full object-cover object-center lg:object-right opacity-85 brightness-[1.02] contrast-[1.05]"
+                  className="hero-bg-blend w-full h-full object-cover object-center lg:object-right brightness-[1.02] contrast-[1.05]"
                 />
               )}
             </motion.div>
           </AnimatePresence>
 
           {/* Precision Gradient Blends: Keeps left text 100% readable while right image remains crisp & vivid */}
-          <div className="absolute inset-0 bg-gradient-to-r from-white via-white/80 lg:via-white/50 to-transparent pointer-events-none z-[1]" />
-          <div className="absolute inset-0 bg-gradient-to-t from-white/40 via-transparent to-transparent pointer-events-none z-[1]" />
+          {/* Soft left wash so the headline always reads cleanly (image itself also fades via .hero-bg-blend) */}
+          <div className="absolute inset-0 pointer-events-none z-[1] hidden lg:block" style={{ background: "linear-gradient(to right, #fff 0%, rgba(255,255,255,0.92) 22%, rgba(255,255,255,0.6) 38%, rgba(255,255,255,0.2) 52%, rgba(255,255,255,0) 64%)" }} />
           {/* Extra contrast guard on mobile so copy never clashes */}
           <div className="absolute inset-0 bg-white/75 sm:bg-white/60 lg:hidden pointer-events-none z-[1]" />
         </div>

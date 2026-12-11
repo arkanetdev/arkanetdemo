@@ -41,7 +41,7 @@ export const ContactProjectForm: React.FC = () => {
               <h3 className="font-heading font-extrabold text-2xl text-[#151E48]">
                 Project Details Received
               </h3>
-              <p className="font-sans text-xs sm:text-sm text-slate-600 leading-relaxed">
+              <p className="font-sans text-xs sm:text-sm text-[#202B61]/85 leading-relaxed">
                 Thank you, <span className="font-semibold text-[#151E48]">{formData.name}</span>. Our solutions team has received your project details and will follow up with <span className="font-semibold text-[#151E48]">{formData.email}</span> shortly.
               </p>
             </div>
@@ -198,7 +198,7 @@ export const ContactProjectForm: React.FC = () => {
 
               {/* Submit Button */}
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
-                <p className="font-sans text-[11px] text-slate-500 text-center sm:text-left">
+                <p className="font-sans text-[11px] text-[#202B61]/70 text-center sm:text-left">
                   Guaranteed confidential. Under NDA upon initial review.
                 </p>
 

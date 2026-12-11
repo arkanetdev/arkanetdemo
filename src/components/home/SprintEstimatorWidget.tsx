@@ -188,7 +188,7 @@ export const SprintEstimatorWidget: React.FC<SprintEstimatorWidgetProps> = ({ on
             </p>
           </div>
 
-          <div className="flex items-center gap-3 text-xs text-slate-500 font-medium">
+          <div className="flex items-center gap-3 text-xs text-[#202B61]/70 font-medium">
             <span className="flex items-center gap-1.5">
               <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
               Live Pricing &amp; Timeline Transparency
@@ -205,7 +205,7 @@ export const SprintEstimatorWidget: React.FC<SprintEstimatorWidgetProps> = ({ on
             {/* Step 1: Select Platform */}
             <div className="bg-white rounded-[4px] border border-slate-200/90 p-5 sm:p-6 space-y-3.5 shadow-none">
               <div className="flex items-center justify-between">
-                <span className="font-sans text-xs font-bold uppercase tracking-wider text-slate-500">
+                <span className="font-sans text-xs font-bold uppercase tracking-wider text-[#202B61]/70">
                   1. Choose Architecture Domain
                 </span>
                 <span className="text-[11px] font-semibold text-[#202B61] bg-slate-100 px-2 py-0.5 rounded-[4px]">
@@ -225,11 +225,11 @@ export const SprintEstimatorWidget: React.FC<SprintEstimatorWidgetProps> = ({ on
                       className={`p-3.5 rounded-[4px] border text-left transition-all duration-200 cursor-pointer flex items-center justify-between group ${
                         isSelected
                           ? "bg-[#202B61] text-white border-[#202B61]"
-                          : "bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200/80 hover:border-slate-300"
+                          : "bg-slate-50 hover:bg-slate-100 text-[#202B61]/85 border-slate-200/80 hover:border-slate-300"
                       }`}
                     >
                       <div className="flex items-center gap-2.5">
-                        <Icon className={`w-4 h-4 ${isSelected ? "text-emerald-400" : "text-slate-500 group-hover:text-[#202B61]"}`} />
+                        <Icon className={`w-4 h-4 ${isSelected ? "text-emerald-400" : "text-[#202B61]/70 group-hover:text-[#202B61]"}`} />
                         <span className="text-xs sm:text-[13px] font-semibold">{platform.name}</span>
                       </div>
                       {isSelected && <Check className="w-4 h-4 text-emerald-400 shrink-0" />}
@@ -242,7 +242,7 @@ export const SprintEstimatorWidget: React.FC<SprintEstimatorWidgetProps> = ({ on
             {/* Step 2: Select Scope & Tier */}
             <div className="bg-white rounded-[4px] border border-slate-200/90 p-5 sm:p-6 space-y-3.5 shadow-none">
               <div className="flex items-center justify-between">
-                <span className="font-sans text-xs font-bold uppercase tracking-wider text-slate-500">
+                <span className="font-sans text-xs font-bold uppercase tracking-wider text-[#202B61]/70">
                   2. Select Project Scope &amp; Scale
                 </span>
                 <span className="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-[4px] border border-emerald-200/60">
@@ -261,21 +261,21 @@ export const SprintEstimatorWidget: React.FC<SprintEstimatorWidgetProps> = ({ on
                       className={`w-full p-4 rounded-[4px] border text-left transition-all duration-200 cursor-pointer flex items-center justify-between ${
                         isSelected
                           ? "bg-[#202B61] text-white border-[#202B61]"
-                          : "bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200/80 hover:border-slate-300"
+                          : "bg-slate-50 hover:bg-slate-100 text-[#202B61]/85 border-slate-200/80 hover:border-slate-300"
                       }`}
                     >
                       <div className="space-y-1 pr-3">
                         <div className="flex items-center gap-2">
-                          <span className={`text-xs sm:text-sm font-bold ${isSelected ? "text-white" : "text-slate-900"}`}>
+                          <span className={`text-xs sm:text-sm font-bold ${isSelected ? "text-white" : "text-[#202B61]/85"}`}>
                             {scope.name}
                           </span>
                           <span className={`text-[10px] font-bold px-2 py-0.5 rounded-[4px] ${
-                            isSelected ? "bg-emerald-400/20 text-emerald-300 border border-emerald-400/30" : "bg-slate-200/70 text-slate-600"
+                            isSelected ? "bg-emerald-400/20 text-emerald-300 border border-emerald-400/30" : "bg-slate-200/70 text-[#202B61]/85"
                           }`}>
                             {scope.badge}
                           </span>
                         </div>
-                        <p className={`text-xs ${isSelected ? "text-white/70" : "text-slate-500"} line-clamp-1`}>
+                        <p className={`text-xs ${isSelected ? "text-white/70" : "text-[#202B61]/70"} line-clamp-1`}>
                           {scope.desc}
                         </p>
                       </div>
@@ -330,7 +330,7 @@ export const SprintEstimatorWidget: React.FC<SprintEstimatorWidgetProps> = ({ on
                 {/* 2 Big Numerical Truth Points */}
                 <div className="grid grid-cols-2 gap-3 p-4 rounded-[4px] bg-slate-50 border border-slate-200/80">
                   <div className="space-y-1">
-                    <span className="text-[11px] font-semibold text-slate-500 flex items-center gap-1">
+                    <span className="text-[11px] font-semibold text-[#202B61]/70 flex items-center gap-1">
                       <Clock className="w-3.5 h-3.5 text-[#202B61]" />
                       Estimated Timeline
                     </span>
@@ -339,11 +339,11 @@ export const SprintEstimatorWidget: React.FC<SprintEstimatorWidgetProps> = ({ on
                     </p>
                   </div>
                   <div className="space-y-1 border-l border-slate-200/80 pl-3">
-                    <span className="text-[11px] font-semibold text-slate-500 flex items-center gap-1">
+                    <span className="text-[11px] font-semibold text-[#202B61]/70 flex items-center gap-1">
                       <Sparkles className="w-3.5 h-3.5 text-[#202B61]" />
                       Sprint Release
                     </span>
-                    <p className="font-sans font-bold text-xs sm:text-sm text-slate-800 pt-1">
+                    <p className="font-sans font-bold text-xs sm:text-sm text-[#202B61]/85 pt-1">
                       {currentSpec.cadence}
                     </p>
                   </div>
@@ -352,10 +352,10 @@ export const SprintEstimatorWidget: React.FC<SprintEstimatorWidgetProps> = ({ on
                 {/* Team Pod */}
                 <div className="space-y-1.5">
                   <span className="text-xs font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-                    <Users className="w-3.5 h-3.5 text-slate-500" />
+                    <Users className="w-3.5 h-3.5 text-[#202B61]/70" />
                     Dedicated Engineering Pod
                   </span>
-                  <p className="text-xs sm:text-sm font-semibold text-slate-800 bg-slate-50 px-3 py-2 rounded-[4px] border border-slate-200/70">
+                  <p className="text-xs sm:text-sm font-semibold text-[#202B61]/85 bg-slate-50 px-3 py-2 rounded-[4px] border border-slate-200/70">
                     {currentSpec.team}
                   </p>
                 </div>
@@ -369,7 +369,7 @@ export const SprintEstimatorWidget: React.FC<SprintEstimatorWidgetProps> = ({ on
                     {currentSpec.stack.map((tech, idx) => (
                       <span
                         key={idx}
-                        className="px-2.5 py-1 rounded-[4px] text-xs font-medium text-slate-700 bg-slate-100 border border-slate-200/80 font-mono"
+                        className="px-2.5 py-1 rounded-[4px] text-xs font-medium text-[#202B61]/85 bg-slate-100 border border-slate-200/80 font-mono"
                       >
                         {tech}
                       </span>

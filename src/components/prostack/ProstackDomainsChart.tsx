@@ -89,7 +89,7 @@ export const ProstackDomainsChart: React.FC = () => {
           </div>
 
           <div className="max-w-md lg:max-w-lg">
-            <p className="font-sans text-sm sm:text-base text-slate-600 leading-relaxed font-normal text-pretty">
+            <p className="font-sans text-sm sm:text-base text-[#202B61]/85 leading-relaxed font-normal text-pretty">
               All eight commercial capabilities compiled into one single engine — eliminating fragile third-party plugins.
             </p>
           </div>
@@ -139,7 +139,7 @@ export const ProstackDomainsChart: React.FC = () => {
 
                     <p
                       className={`text-xs leading-relaxed line-clamp-2 ${
-                        isHovered ? "text-white/80" : "text-slate-600"
+                        isHovered ? "text-white/80" : "text-[#202B61]/85"
                       }`}
                     >
                       {domain.description}
@@ -148,7 +148,7 @@ export const ProstackDomainsChart: React.FC = () => {
 
                   <div
                     className={`mt-4 pt-3 border-t text-[11px] font-semibold flex items-center justify-between ${
-                      isHovered ? "border-white/15 text-white/90" : "border-slate-200/80 text-slate-500"
+                      isHovered ? "border-white/15 text-white/90" : "border-slate-200/80 text-[#202B61]/70"
                     }`}
                   >
                     <span>Metric:</span>
@@ -220,7 +220,7 @@ export const ProstackDomainsChart: React.FC = () => {
 
                     <p
                       className={`text-xs leading-relaxed line-clamp-2 ${
-                        isHovered ? "text-white/80" : "text-slate-600"
+                        isHovered ? "text-white/80" : "text-[#202B61]/85"
                       }`}
                     >
                       {domain.description}
@@ -229,7 +229,7 @@ export const ProstackDomainsChart: React.FC = () => {
 
                   <div
                     className={`mt-4 pt-3 border-t text-[11px] font-semibold flex items-center justify-between ${
-                      isHovered ? "border-white/15 text-white/90" : "border-slate-200/80 text-slate-500"
+                      isHovered ? "border-white/15 text-white/90" : "border-slate-200/80 text-[#202B61]/70"
                     }`}
                   >
                     <span>Metric:</span>
@@ -245,7 +245,7 @@ export const ProstackDomainsChart: React.FC = () => {
         </div>
 
         {/* ── 3. BOTTOM CONTINUATION PROMPT ── */}
-        <div className="pt-2 flex items-center justify-between border-t border-slate-100 text-xs text-slate-500">
+        <div className="pt-2 flex items-center justify-between border-t border-slate-100 text-xs text-[#202B61]/70">
           <div className="flex items-center gap-1.5 font-semibold text-[#202B61]">
             <span>Explore deep-dives for Domains 01–04 below</span>
             <ArrowDown className="w-3.5 h-3.5" />

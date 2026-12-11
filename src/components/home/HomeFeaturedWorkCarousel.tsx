@@ -173,7 +173,7 @@ export const HomeFeaturedWorkCarousel: React.FC<HomeFeaturedWorkCarouselProps> =
                       <h3 className="font-heading font-black text-lg sm:text-2xl lg:text-3xl text-[#202B61] tracking-tight leading-snug line-clamp-1">
                         {slide.name}
                       </h3>
-                      <p className="font-sans text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-2 mt-1 font-normal">
+                      <p className="font-sans text-xs sm:text-sm text-[#202B61]/85 leading-relaxed line-clamp-2 mt-1 font-normal">
                         {slide.description}
                       </p>
                     </div>
@@ -195,7 +195,7 @@ export const HomeFeaturedWorkCarousel: React.FC<HomeFeaturedWorkCarouselProps> =
                         <div className="font-heading font-black text-base sm:text-xl lg:text-2xl text-[#202B61] tracking-tight leading-none">
                           {slide.metrics.stat1.value}
                         </div>
-                        <div className="font-sans text-[10px] sm:text-xs text-slate-500 mt-1 leading-tight line-clamp-1">
+                        <div className="font-sans text-[10px] sm:text-xs text-[#202B61]/70 mt-1 leading-tight line-clamp-1">
                           {slide.metrics.stat1.label}
                         </div>
                       </div>
@@ -203,7 +203,7 @@ export const HomeFeaturedWorkCarousel: React.FC<HomeFeaturedWorkCarouselProps> =
                         <div className="font-heading font-black text-base sm:text-xl lg:text-2xl text-[#202B61] tracking-tight leading-none">
                           {slide.metrics.stat2.value}
                         </div>
-                        <div className="font-sans text-[10px] sm:text-xs text-slate-500 mt-1 leading-tight line-clamp-1">
+                        <div className="font-sans text-[10px] sm:text-xs text-[#202B61]/70 mt-1 leading-tight line-clamp-1">
                           {slide.metrics.stat2.label}
                         </div>
                       </div>
@@ -211,7 +211,7 @@ export const HomeFeaturedWorkCarousel: React.FC<HomeFeaturedWorkCarouselProps> =
                         <div className="font-heading font-black text-base sm:text-xl lg:text-2xl text-[#202B61] tracking-tight leading-none">
                           {slide.metrics.stat3.value}
                         </div>
-                        <div className="font-sans text-[10px] sm:text-xs text-slate-500 mt-1 leading-tight line-clamp-1">
+                        <div className="font-sans text-[10px] sm:text-xs text-[#202B61]/70 mt-1 leading-tight line-clamp-1">
                           {slide.metrics.stat3.label}
                         </div>
                       </div>

@@ -44,7 +44,7 @@ export const ProstackHero: React.FC = () => {
           </h2>
 
           {/* Clearly Differentiated, Breathable Content Description */}
-          <p className="font-sans text-base sm:text-lg lg:text-xl text-slate-500 font-normal leading-[1.65] max-w-2xl text-pretty pt-0.5">
+          <p className="font-sans text-base sm:text-lg lg:text-xl text-[#202B61]/70 font-normal leading-[1.65] max-w-2xl text-pretty pt-0.5">
             Build and scale high-performance websites and online storefronts with an integrated platform combining CMS, headless commerce, automated SEO, and security infrastructure.
           </p>
 

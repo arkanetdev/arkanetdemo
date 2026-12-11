@@ -31,7 +31,7 @@ export const ProstackComparison: React.FC = () => {
           </div>
 
           <div className="max-w-md lg:max-w-lg">
-            <p className="font-sans text-sm sm:text-base text-slate-600 leading-relaxed font-normal text-pretty">
+            <p className="font-sans text-sm sm:text-base text-[#202B61]/85 leading-relaxed font-normal text-pretty">
               Why growing brands replace dozens of brittle third-party plugins with Prostack.
             </p>
           </div>
@@ -49,7 +49,7 @@ export const ProstackComparison: React.FC = () => {
               <h3 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-[32px] text-[#202B61] leading-tight">
                 Fragmented Plugin Stack
               </h3>
-              <p className="font-sans text-sm text-slate-500 leading-relaxed font-normal text-pretty">
+              <p className="font-sans text-sm text-[#202B61]/70 leading-relaxed font-normal text-pretty">
                 Stitching together external plugins creates unpredictable failure points, slow load times, and ongoing maintenance debt.
               </p>
             </div>
@@ -61,7 +61,7 @@ export const ProstackComparison: React.FC = () => {
                   <div className="w-5 h-5 rounded-full bg-rose-50 border border-rose-200/80 flex items-center justify-center shrink-0 mt-0.5 text-rose-500">
                     <X className="w-3 h-3 stroke-[2.5]" />
                   </div>
-                  <span className="font-sans text-sm sm:text-[15px] text-slate-600 leading-relaxed font-normal">
+                  <span className="font-sans text-sm sm:text-[15px] text-[#202B61]/85 leading-relaxed font-normal">
                     {point}
                   </span>
                 </div>
@@ -82,7 +82,7 @@ export const ProstackComparison: React.FC = () => {
               <h3 className="font-heading font-extrabold text-2xl sm:text-3xl lg:text-[32px] text-[#202B61] leading-tight">
                 Single Compiled Core
               </h3>
-              <p className="font-sans text-sm text-slate-500 leading-relaxed font-normal text-pretty">
+              <p className="font-sans text-sm text-[#202B61]/70 leading-relaxed font-normal text-pretty">
                 CMS authoring, commerce, data automation, and edge delivery compiled into a single connected operational core.
               </p>
             </div>

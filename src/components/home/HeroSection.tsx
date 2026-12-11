@@ -25,6 +25,13 @@ export const HeroSection: React.FC<HeroSectionProps> = () => {
         />
       </div>
 
+      {/* ── FROSTED GLASS LAYER: above the video, behind the text (light) ── */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 z-[5] pointer-events-none bg-white/10 backdrop-blur-md"
+        style={{ WebkitBackdropFilter: "blur(12px)" }}
+      />
+
       {/* ── PURE EDITORIAL HEADLINE & SUBTITLE (ZERO MICRO-ELEMENTS, ZERO WAVES, ZERO CLUTTER) ── */}
       <div className="relative z-10 w-full max-w-[1400px] mx-auto text-center flex flex-col items-center justify-center pointer-events-none px-4 sm:px-8">
         <h1 className="hero-h1 text-[#202B61] text-center max-w-5xl sm:max-w-6xl mx-auto drop-shadow-[0_2px_20px_rgba(32,43,97,0.06)] leading-[1.12]">

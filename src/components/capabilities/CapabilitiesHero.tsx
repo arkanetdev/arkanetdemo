@@ -28,7 +28,7 @@ export const CapabilitiesHero: React.FC = () => {
           <h1 className="hero-h1 font-heading font-extrabold text-[#202B61] text-4xl sm:text-6xl lg:text-[68px] tracking-tight leading-[1.05] text-balance">
             Full–Stack Engineering &amp; Applied AI Capabilities
           </h1>
-          <p className="font-sans text-base sm:text-lg lg:text-xl text-slate-600 leading-relaxed font-normal max-w-2xl text-pretty pt-1">
+          <p className="font-sans text-base sm:text-lg lg:text-xl text-[#202B61]/85 leading-relaxed font-normal max-w-2xl text-pretty pt-1">
             We identify where modern technology and AI create genuine value in your operation, then engineer scalable digital products built to perform.
           </p>
 

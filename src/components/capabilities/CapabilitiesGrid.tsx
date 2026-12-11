@@ -143,7 +143,7 @@ export const CapabilitiesGrid: React.FC = () => {
                   </h3>
 
                   {/* Description */}
-                  <p className="font-sans text-xs sm:text-[13.5px] text-slate-600 leading-relaxed font-normal text-pretty">
+                  <p className="font-sans text-xs sm:text-[13.5px] text-[#202B61]/85 leading-relaxed font-normal text-pretty">
                     {practice.description}
                   </p>
                 </div>

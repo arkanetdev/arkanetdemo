@@ -98,7 +98,7 @@ export const ProductsCatalog: React.FC = () => {
                   className={`inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs sm:text-sm font-heading font-semibold transition-all duration-150 cursor-pointer whitespace-nowrap ${
                     isActive
                       ? "bg-[#202B61] text-white shadow-xs"
-                      : "text-slate-600 hover:text-[#202B61] hover:bg-slate-100/70"
+                      : "text-[#202B61]/85 hover:text-[#202B61] hover:bg-slate-100/70"
                   }`}
                 >
                   <IconComponent className={`w-3.5 sm:w-4 h-3.5 sm:h-4 ${
@@ -215,7 +215,7 @@ export const ProductsCatalog: React.FC = () => {
                     </div>
 
                     {/* Short Description (1-2 lines) */}
-                    <p className="font-sans text-xs text-slate-500 line-clamp-2 leading-relaxed">
+                    <p className="font-sans text-xs text-[#202B61]/70 line-clamp-2 leading-relaxed">
                       {product.description}
                     </p>
                   </div>
@@ -243,7 +243,7 @@ export const ProductsCatalog: React.FC = () => {
             <p className="font-heading font-bold text-base text-[#202B61]">
               No products found
             </p>
-            <p className="font-sans text-xs text-slate-500 max-w-sm mx-auto">
+            <p className="font-sans text-xs text-[#202B61]/70 max-w-sm mx-auto">
               No applications or developer tools match &ldquo;{searchQuery}&rdquo;. Try clearing your search query or selecting another category.
             </p>
             <button

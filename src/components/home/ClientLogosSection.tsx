@@ -44,7 +44,7 @@ export const ClientLogosSection: React.FC<ClientLogosSectionProps> = () => {
   return (
     <section
       id="trusted-by"
-      className="relative w-full bg-white text-[#202B61] select-none py-7 sm:py-8 lg:py-9 overflow-hidden font-sans border-y border-slate-200/80"
+      className="full-bleed relative w-full bg-white text-[#202B61] select-none py-7 sm:py-8 lg:py-9 overflow-hidden font-sans border-y border-slate-200/80"
     >
       <div className="w-full">
         {/* Subtle Section Label */}

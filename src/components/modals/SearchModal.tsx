@@ -46,7 +46,7 @@ function MagneticCloseButton({ onClick }: { onClick: () => void }) {
       <motion.div
         animate={{ rotate: isHovered ? 90 : 0 }}
         transition={{ type: "spring", stiffness: 260, damping: 18 }}
-        className="text-slate-600 group-hover:text-white transition-colors duration-300"
+        className="text-[#202B61]/85 group-hover:text-white transition-colors duration-300"
       >
         <X className="w-4 h-4" strokeWidth={2.5} />
       </motion.div>
@@ -109,7 +109,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
                   className="block p-3 rounded-lg hover:bg-subtle transition-colors border border-transparent hover:border-borderline"
                 >
                   <div className="font-semibold text-sm text-navy">{item.title}</div>
-                  <div className="text-xs text-slate-500 line-clamp-1 mt-0.5">{item.desc}</div>
+                  <div className="text-xs text-[#202B61]/70 line-clamp-1 mt-0.5">{item.desc}</div>
                 </a>
               ))
             ) : (

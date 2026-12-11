@@ -124,7 +124,7 @@ export const WorkFilterGrid: React.FC = () => {
 
         {/* ── PROJECT LISTINGS (SWITCHABLE) ── */}
         {filteredProjects.length === 0 ? (
-          <div className="py-20 text-center bg-white rounded-2xl border border-slate-200 text-slate-500 text-sm">
+          <div className="py-20 text-center bg-white rounded-2xl border border-slate-200 text-[#202B61]/70 text-sm">
             No projects found for category &quot;{activeCategory}&quot;.
           </div>
         ) : viewMode === "detailed" ? (
@@ -179,7 +179,7 @@ export const WorkFilterGrid: React.FC = () => {
                           <ArrowUpRight className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400 group-hover:text-[#202B61] transition-transform duration-200 group-hover:scale-125 shrink-0" />
                         </div>
 
-                        <p className="font-sans text-sm text-slate-600 font-normal leading-relaxed max-w-2xl line-clamp-2">
+                        <p className="font-sans text-sm text-[#202B61]/85 font-normal leading-relaxed max-w-2xl line-clamp-2">
                           {project.description}
                         </p>
                       </div>
@@ -248,7 +248,7 @@ export const WorkFilterGrid: React.FC = () => {
                         {project.title}
                       </h3>
 
-                      <p className="font-sans text-xs sm:text-sm text-slate-600 line-clamp-2 leading-relaxed mt-1">
+                      <p className="font-sans text-xs sm:text-sm text-[#202B61]/85 line-clamp-2 leading-relaxed mt-1">
                         {project.description}
                       </p>
                     </div>

@@ -213,9 +213,9 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
       </AnimatePresence>
 
       {/* ── SLEEK, PREMIUM FLOATING PILL NAVBAR (ORGANIC, NOT BOXY, NO DROP SHADOW) ── */}
-      <header className={`menu-bar fixed top-3 sm:top-5 left-0 right-0 z-50 px-4 sm:px-8 lg:px-12 max-w-[1400px] mx-auto w-full pointer-events-none transition-all duration-300 ease-in-out ${isHeaderVisible || mobileMenuOpen ? "translate-y-0 opacity-100" : "-translate-y-28 opacity-0 pointer-events-none"}`}>
+      <header className={`menu-bar fixed top-3 sm:top-5 left-0 right-0 z-50 gutter-x w-full pointer-events-none transition-all duration-300 ease-in-out ${isHeaderVisible || mobileMenuOpen ? "translate-y-0 opacity-100" : "-translate-y-28 opacity-0 pointer-events-none"}`}>
         <div
-          className="pointer-events-auto bg-white/95 backdrop-blur-xl border border-slate-200/90 shadow-none rounded-full px-4 sm:px-7 py-2.5 sm:py-3 flex items-center justify-between gap-4 w-full"
+          className="pointer-events-auto bg-white/95 backdrop-blur-xl border border-slate-200/90 shadow-none rounded-full px-4 sm:px-7 py-2.5 sm:py-3 flex items-center justify-between gap-4 w-full max-w-[1400px] mx-auto"
         >
           {/* 1. BRAND LOGO & NAME (LEFT) */}
           <div className="flex items-center flex-1">
@@ -238,7 +238,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
           </div>
 
           {/* 2. NAVIGATION MENU (CENTER - ALL BUTTONS TOGETHER WITH IDENTICAL SIZE & TYPOGRAPHY) */}
-          <nav className="hidden md:flex items-center justify-center gap-1 lg:gap-1.5">
+          <nav className="hidden lg:flex items-center justify-center gap-1 lg:gap-1.5">
             {/* Home Link */}
             <Link
               href="/"
@@ -336,7 +336,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
             <Link
               href="/products"
               onClick={handleNavClick}
-              className={`hidden md:inline-flex items-center justify-center h-8 sm:h-[34px] px-3.5 sm:px-4 rounded-full font-prostack font-extrabold text-xs lg:text-[13.5px] tracking-normal leading-none transition-all duration-200 shadow-none active:scale-95 cursor-pointer select-none ${
+              className={`hidden lg:inline-flex items-center justify-center h-8 sm:h-[34px] px-3.5 sm:px-4 rounded-full font-prostack font-extrabold text-xs lg:text-[13.5px] tracking-normal leading-none transition-all duration-200 shadow-none active:scale-95 cursor-pointer select-none ${
                 isProductsActive
                   ? "bg-[#202B61] text-white ring-2 ring-[#202B61] ring-offset-2"
                   : "bg-[#202B61] hover:bg-[#202B61]/90 text-white"
@@ -349,7 +349,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="md:hidden p-2 rounded-full text-[#202B61] hover:bg-[#202B61]/5 transition-colors cursor-pointer"
+              className="lg:hidden p-2 rounded-full text-[#202B61] hover:bg-[#202B61]/5 transition-colors cursor-pointer"
               aria-label="Toggle navigation menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -394,7 +394,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-30 bg-[#202B61]/25 backdrop-blur-[2px] md:hidden cursor-pointer pointer-events-auto"
+            className="fixed inset-0 z-30 bg-[#202B61]/25 backdrop-blur-[2px] lg:hidden cursor-pointer pointer-events-auto"
             onClick={() => setMobileMenuOpen(false)}
           />
         )}
@@ -408,7 +408,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -16 }}
             transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-            className="mobile-menu-drawer fixed inset-x-0 top-[64px] sm:top-[74px] z-40 px-3 sm:px-4 md:hidden pointer-events-auto font-prostack"
+            className="mobile-menu-drawer fixed inset-x-0 top-[64px] sm:top-[74px] z-40 px-3 sm:px-4 lg:hidden pointer-events-auto font-prostack"
           >
             <div className="bg-white/98 backdrop-blur-2xl border border-slate-200/90 shadow-2xl rounded-2xl sm:rounded-3xl p-4 sm:p-5 space-y-3 sm:space-y-4 max-h-[calc(100dvh-80px)] overflow-y-auto overscroll-contain font-prostack">
               <div className="flex flex-col space-y-1">

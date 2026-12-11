@@ -30,7 +30,7 @@ export const ProstackCTA: React.FC<ProstackCTAProps> = ({ onOpenBooking }) => {
         </h2>
 
         {/* Subtitle with Ample Margin Before Buttons */}
-        <p className="font-sans text-base sm:text-lg text-slate-600 max-w-xl leading-relaxed text-pretty mb-8 sm:mb-10">
+        <p className="font-sans text-base sm:text-lg text-[#202B61]/85 max-w-xl leading-relaxed text-pretty mb-8 sm:mb-10">
           Experience an integrated platform engineered for creating, managing, and accelerating your online commerce.
         </p>
 

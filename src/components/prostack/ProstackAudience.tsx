@@ -49,7 +49,7 @@ export const ProstackAudience: React.FC = () => {
           <h2 className="section-h2 text-2xl sm:text-3xl lg:text-4xl font-heading font-extrabold text-[#202B61] leading-snug">
             Built for High-Growth Teams &amp; Modern Enterprises
           </h2>
-          <p className="font-sans text-sm sm:text-base text-slate-600 leading-relaxed font-normal text-pretty">
+          <p className="font-sans text-sm sm:text-base text-[#202B61]/85 leading-relaxed font-normal text-pretty">
             Engineered for organizations that have outgrown rigid templates and demand enterprise-grade scalability.
           </p>
         </div>
@@ -72,7 +72,7 @@ export const ProstackAudience: React.FC = () => {
 
                   {/* Symmetrical Body Copy (Uniform Font Size, Uniform Line Count, No Alternate Sizes) */}
                   <div className="h-[4.75rem] sm:h-[5.25rem] flex items-start">
-                    <p className="font-sans text-[13.5px] sm:text-sm text-slate-600 leading-relaxed font-normal text-pretty">
+                    <p className="font-sans text-[13.5px] sm:text-sm text-[#202B61]/85 leading-relaxed font-normal text-pretty">
                       {card.description}
                     </p>
                   </div>
@@ -82,7 +82,7 @@ export const ProstackAudience: React.FC = () => {
                 <div className="pt-4 mt-6 border-t border-slate-100">
                   <p className="font-sans text-xs text-[#202B61] leading-relaxed">
                     <span className="font-bold">Key advantage:</span>{" "}
-                    <span className="font-normal text-slate-600">{card.advantage}</span>
+                    <span className="font-normal text-[#202B61]/85">{card.advantage}</span>
                   </p>
                 </div>
               </div>

@@ -58,7 +58,7 @@ export const ProstackArchitecture: React.FC = () => {
           </div>
 
           <div className="max-w-md lg:max-w-lg">
-            <p className="font-sans text-sm sm:text-base text-slate-600 leading-relaxed font-normal text-pretty">
+            <p className="font-sans text-sm sm:text-base text-[#202B61]/85 leading-relaxed font-normal text-pretty">
               Modern businesses waste thousands of dollars gluing together fragile third-party plugins. Prostack unifies authoring, commerce, automation, and edge distribution into a single compiled architecture.
             </p>
           </div>
@@ -99,7 +99,7 @@ export const ProstackArchitecture: React.FC = () => {
 
                   {/* Symmetrical Body Copy (Uniform 4-Line Height Container) */}
                   <div className="h-[4.75rem] sm:h-[5.25rem] flex items-start">
-                    <p className="font-sans text-[13.5px] sm:text-[14px] text-slate-600 leading-relaxed font-normal text-pretty">
+                    <p className="font-sans text-[13.5px] sm:text-[14px] text-[#202B61]/85 leading-relaxed font-normal text-pretty">
                       {tier.description}
                     </p>
                   </div>

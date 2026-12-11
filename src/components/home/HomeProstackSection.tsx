@@ -94,7 +94,7 @@ export const HomeProstackSection: React.FC<HomeProstackSectionProps> = () => {
 
                   {/* Editorial Narrative Paragraph: Balanced 4 lines with increased breathing room */}
                   <div className="mt-4 sm:mt-5 min-h-[5.5rem] sm:min-h-[5.85rem] flex items-start">
-                    <p className="font-sans text-[13.5px] sm:text-[14px] xl:text-[14.5px] text-slate-600 leading-[1.65] font-normal text-pretty line-clamp-4">
+                    <p className="font-sans text-[13.5px] sm:text-[14px] xl:text-[14.5px] text-[#202B61]/85 leading-[1.65] font-normal text-pretty line-clamp-4">
                       {pillar.description}
                     </p>
                   </div>

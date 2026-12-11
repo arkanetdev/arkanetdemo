@@ -21,7 +21,7 @@ export const MidPageCtaBand: React.FC = () => {
             {/* Response Status Pill */}
             <div className="inline-flex items-center gap-2.5 bg-slate-100 rounded-full px-4 py-2 border border-slate-200/80">
               <Clock className="w-4 h-4 text-[#202B61] shrink-0" />
-              <p className="font-sans text-xs sm:text-sm text-slate-700 font-medium tracking-normal">
+              <p className="font-sans text-xs sm:text-sm text-[#202B61]/85 font-medium tracking-normal">
                 Usually reply in under 15 min <span className="text-slate-300 mx-1.5">|</span> 9 AM – 10 PM IST
               </p>
             </div>

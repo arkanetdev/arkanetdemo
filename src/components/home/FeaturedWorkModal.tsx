@@ -51,7 +51,7 @@ export const FeaturedWorkModal: React.FC<FeaturedWorkModalProps> = ({
           <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-[#202B61] leading-tight text-balance">
             {app.name}
           </h3>
-          <p className="font-sans text-xs sm:text-sm text-slate-500 font-medium">
+          <p className="font-sans text-xs sm:text-sm text-[#202B61]/70 font-medium">
             {app.subCategory} • Delivered {app.year}
           </p>
         </div>
@@ -101,7 +101,7 @@ export const FeaturedWorkModal: React.FC<FeaturedWorkModalProps> = ({
             <div className="font-heading font-black text-lg sm:text-xl text-[#202B61] leading-tight">
               {app.metrics.stat1.value}
             </div>
-            <div className="font-sans text-[11px] sm:text-xs text-slate-500 mt-0.5 leading-tight line-clamp-1">
+            <div className="font-sans text-[11px] sm:text-xs text-[#202B61]/70 mt-0.5 leading-tight line-clamp-1">
               {app.metrics.stat1.label}
             </div>
           </div>
@@ -109,7 +109,7 @@ export const FeaturedWorkModal: React.FC<FeaturedWorkModalProps> = ({
             <div className="font-heading font-black text-lg sm:text-xl text-[#202B61] leading-tight">
               {app.metrics.stat2.value}
             </div>
-            <div className="font-sans text-[11px] sm:text-xs text-slate-500 mt-0.5 leading-tight line-clamp-1">
+            <div className="font-sans text-[11px] sm:text-xs text-[#202B61]/70 mt-0.5 leading-tight line-clamp-1">
               {app.metrics.stat2.label}
             </div>
           </div>
@@ -117,7 +117,7 @@ export const FeaturedWorkModal: React.FC<FeaturedWorkModalProps> = ({
             <div className="font-heading font-black text-lg sm:text-xl text-[#202B61] leading-tight">
               {app.metrics.stat3.value}
             </div>
-            <div className="font-sans text-[11px] sm:text-xs text-slate-500 mt-0.5 leading-tight line-clamp-1">
+            <div className="font-sans text-[11px] sm:text-xs text-[#202B61]/70 mt-0.5 leading-tight line-clamp-1">
               {app.metrics.stat3.label}
             </div>
           </div>
@@ -128,7 +128,7 @@ export const FeaturedWorkModal: React.FC<FeaturedWorkModalProps> = ({
           <h4 className="font-heading font-bold text-sm uppercase tracking-wider text-[#202B61]">
             Project Overview
           </h4>
-          <p className="font-sans text-sm text-slate-600 leading-relaxed font-normal">
+          <p className="font-sans text-sm text-[#202B61]/85 leading-relaxed font-normal">
             {app.description}
           </p>
         </div>
@@ -139,7 +139,7 @@ export const FeaturedWorkModal: React.FC<FeaturedWorkModalProps> = ({
             <h4 className="font-heading font-bold text-sm uppercase tracking-wider text-[#202B61]">
               Architecture Highlights
             </h4>
-            <div className="space-y-1.5 text-xs sm:text-sm text-slate-700">
+            <div className="space-y-1.5 text-xs sm:text-sm text-[#202B61]/85">
               {app.highlights.map((h, i) => (
                 <div key={i} className="flex items-start gap-2">
                   <span className="text-[#202B61] font-bold">•</span>

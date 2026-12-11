@@ -81,7 +81,7 @@ export const InteractiveShowcaseGrid: React.FC<InteractiveShowcaseGridProps> = (
             <h2 className="section-h2 text-2xl sm:text-3xl lg:text-4xl font-heading font-extrabold text-[#202B61] leading-snug">
               Full–Stack Engineering &amp; Applied AI Capabilities
             </h2>
-            <p className="font-sans text-sm sm:text-base text-slate-600 leading-relaxed font-normal max-w-2xl text-pretty">
+            <p className="font-sans text-sm sm:text-base text-[#202B61]/85 leading-relaxed font-normal max-w-2xl text-pretty">
               We identify where modern technology and AI create genuine value in your operation, then engineer scalable digital products built to perform.
             </p>
           </div>
@@ -131,7 +131,7 @@ export const InteractiveShowcaseGrid: React.FC<InteractiveShowcaseGridProps> = (
 
                   {/* Symmetrical Description Container (Ample height, no ellipsis truncation) */}
                   <div className="min-h-[5.5rem] sm:min-h-[5.85rem] flex items-start">
-                    <p className="font-sans text-[13px] sm:text-[13.5px] xl:text-[14px] text-slate-600 leading-[1.62] font-normal text-pretty">
+                    <p className="font-sans text-[13px] sm:text-[13.5px] xl:text-[14px] text-[#202B61]/85 leading-[1.62] font-normal text-pretty">
                       {card.description}
                     </p>
                   </div>

@@ -53,7 +53,7 @@ const MagneticCloseButton: React.FC<{ onClick: () => void }> = ({ onClick }) => 
       <motion.div
         animate={{ rotate: isHovered ? 90 : 0 }}
         transition={{ type: "spring", stiffness: 260, damping: 18 }}
-        className="text-slate-700 group-hover:text-white transition-colors duration-300"
+        className="text-[#202B61]/85 group-hover:text-white transition-colors duration-300"
       >
         <X className="w-[18px] h-[18px]" strokeWidth={2.5} />
       </motion.div>
@@ -183,7 +183,7 @@ const ChipToggle: React.FC<{
     className={`relative overflow-hidden px-4 py-2 rounded-full text-sm font-semibold border transition-colors duration-300 cursor-pointer select-none ${
       active
         ? "border-[#202B61] bg-[#202B61] text-white"
-        : "border-slate-200 bg-white text-slate-700 hover:border-slate-400 hover:text-[#202B61]"
+        : "border-slate-200 bg-white text-[#202B61]/85 hover:border-slate-400 hover:text-[#202B61]"
     }`}
   >
     <span className="relative z-10 flex items-center gap-1.5">

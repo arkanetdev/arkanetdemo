@@ -211,7 +211,7 @@ export const WorkDetailModal: React.FC<WorkDetailModalProps> = ({
                   </h1>
 
                   {/* Description */}
-                  <p className="font-sans text-sm sm:text-base text-slate-600 font-normal leading-relaxed">
+                  <p className="font-sans text-sm sm:text-base text-[#202B61]/85 font-normal leading-relaxed">
                     {currentProject.description}
                   </p>
 
@@ -223,7 +223,7 @@ export const WorkDetailModal: React.FC<WorkDetailModalProps> = ({
                       </div>
                       <div className="text-xs sm:text-sm">
                         <p className="font-bold text-[#202B61]">{details.client}</p>
-                        <p className="text-slate-500 font-sans text-xs">{details.services.join(" • ")}</p>
+                        <p className="text-[#202B61]/70 font-sans text-xs">{details.services.join(" • ")}</p>
                       </div>
                     </div>
                     {(details.liveUrl || currentProject.liveUrl) && (
@@ -256,7 +256,7 @@ export const WorkDetailModal: React.FC<WorkDetailModalProps> = ({
                       <h3 className="font-heading font-bold text-lg sm:text-xl text-[#202B61]">
                         Project Overview
                       </h3>
-                      <p className="font-sans text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+                      <p className="font-sans text-sm sm:text-base text-[#202B61]/85 leading-relaxed font-normal">
                         {details.overview}
                       </p>
                     </div>
@@ -265,7 +265,7 @@ export const WorkDetailModal: React.FC<WorkDetailModalProps> = ({
                       <h3 className="font-heading font-bold text-lg sm:text-xl text-[#202B61]">
                         The Challenge
                       </h3>
-                      <p className="font-sans text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+                      <p className="font-sans text-sm sm:text-base text-[#202B61]/85 leading-relaxed font-normal">
                         {details.challenge}
                       </p>
                     </div>
@@ -276,7 +276,7 @@ export const WorkDetailModal: React.FC<WorkDetailModalProps> = ({
                     <h3 className="font-heading font-bold text-lg sm:text-xl text-[#202B61]">
                       Engineering Strategy &amp; Solution
                     </h3>
-                    <p className="font-sans text-sm sm:text-base text-slate-600 leading-relaxed font-normal max-w-4xl">
+                    <p className="font-sans text-sm sm:text-base text-[#202B61]/85 leading-relaxed font-normal max-w-4xl">
                       {details.solution}
                     </p>
                   </div>
@@ -296,7 +296,7 @@ export const WorkDetailModal: React.FC<WorkDetailModalProps> = ({
                             <h3 className="font-heading font-bold text-lg sm:text-xl text-[#202B61]">
                               Live Flagship Experience &amp; Architecture
                             </h3>
-                            <span className="text-xs font-semibold text-slate-500 font-sans">
+                            <span className="text-xs font-semibold text-[#202B61]/70 font-sans">
                               {extraScreenshots.length} Live Showcases
                             </span>
                           </div>
@@ -363,7 +363,7 @@ export const WorkDetailModal: React.FC<WorkDetailModalProps> = ({
                               <div className="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl text-[#202B61] tracking-tight leading-none mb-3">
                                 {stat}
                               </div>
-                              <p className="font-sans text-xs sm:text-sm text-slate-600 leading-relaxed">
+                              <p className="font-sans text-xs sm:text-sm text-[#202B61]/85 leading-relaxed">
                                 {label}
                               </p>
                             </>
@@ -380,14 +380,14 @@ export const WorkDetailModal: React.FC<WorkDetailModalProps> = ({
 
                 {/* ── 5. TECH STACK CARD ── */}
                 <div className="bg-white rounded-2xl border border-slate-200/90 p-7 sm:p-10 shadow-2xs space-y-4">
-                  <h4 className="font-heading font-bold text-xs uppercase tracking-wider text-slate-500">
+                  <h4 className="font-heading font-bold text-xs uppercase tracking-wider text-[#202B61]/70">
                     Tech Stack &amp; Architecture
                   </h4>
                   <div className="flex flex-wrap gap-2">
                     {details.techStack.map((tech, idx) => (
                       <span
                         key={idx}
-                        className="bg-[#f8fafc] text-slate-700 text-xs sm:text-sm font-medium font-sans px-3.5 py-1.5 rounded-lg border border-slate-200/80 hover:border-[#202B61] transition-colors"
+                        className="bg-[#f8fafc] text-[#202B61]/85 text-xs sm:text-sm font-medium font-sans px-3.5 py-1.5 rounded-lg border border-slate-200/80 hover:border-[#202B61] transition-colors"
                       >
                         {tech}
                       </span>

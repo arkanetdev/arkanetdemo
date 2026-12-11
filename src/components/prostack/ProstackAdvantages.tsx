@@ -14,7 +14,7 @@ export const ProstackAdvantages: React.FC = () => {
             <h2 className="section-h2 text-2xl sm:text-3xl lg:text-4xl font-heading font-extrabold text-[#202B61] leading-snug text-balance">
               Why Organizations Migrate to Prostack
             </h2>
-            <p className="font-sans text-sm sm:text-base text-slate-600 leading-relaxed text-pretty">
+            <p className="font-sans text-sm sm:text-base text-[#202B61]/85 leading-relaxed text-pretty">
               Engineered from the ground up to solve operational friction without bloated plugins, performance regressions, or arbitrary revenue cuts.
             </p>
 
@@ -22,7 +22,7 @@ export const ProstackAdvantages: React.FC = () => {
               <span className="font-heading font-bold text-xs uppercase tracking-wider text-[#202B61] block">
                 The Prostack Platform Guarantee
               </span>
-              <p className="font-sans text-xs sm:text-sm text-slate-600 leading-relaxed">
+              <p className="font-sans text-xs sm:text-sm text-[#202B61]/85 leading-relaxed">
                 Zero third-party runtime dependencies. Continuous automated regression tests ensure every deployment maintains 95+ Core Web Vitals and zero checkout interruptions.
               </p>
             </div>
@@ -38,7 +38,7 @@ export const ProstackAdvantages: React.FC = () => {
                 <h3 className="font-heading font-bold text-base sm:text-lg text-[#202B61]">
                   {benefit.title}
                 </h3>
-                <p className="font-sans text-sm text-slate-600 leading-relaxed text-pretty font-normal">
+                <p className="font-sans text-sm text-[#202B61]/85 leading-relaxed text-pretty font-normal">
                   {benefit.detail}
                 </p>
               </div>

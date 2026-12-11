@@ -69,7 +69,7 @@ export const ProstackDomainsFrontOffice: React.FC = () => {
           </div>
 
           <div className="max-w-md lg:max-w-lg">
-            <p className="font-sans text-sm sm:text-base text-slate-600 leading-relaxed font-normal text-pretty">
+            <p className="font-sans text-sm sm:text-base text-[#202B61]/85 leading-relaxed font-normal text-pretty">
               Content authoring, multi-currency commerce, visual drag-and-drop assembly, and sub-50ms edge delivery.
             </p>
           </div>
@@ -123,7 +123,7 @@ export const ProstackDomainsFrontOffice: React.FC = () => {
                   {/* Description */}
                   <p
                     className={`font-sans text-[13px] sm:text-[13.5px] leading-relaxed font-normal ${
-                      isDark ? "text-white/80" : "text-slate-600"
+                      isDark ? "text-white/80" : "text-[#202B61]/85"
                     }`}
                   >
                     {domain.description}
@@ -149,7 +149,7 @@ export const ProstackDomainsFrontOffice: React.FC = () => {
         </div>
 
         {/* ── 3. BOTTOM CONTINUATION PROMPT ── */}
-        <div className="pt-2 flex items-center justify-between border-t border-slate-100 text-xs text-slate-500">
+        <div className="pt-2 flex items-center justify-between border-t border-slate-100 text-xs text-[#202B61]/70">
           <div className="flex items-center gap-1.5 font-semibold text-[#202B61]">
             <span>Continue to Infrastructure &amp; Intelligence Domains 05–08 below</span>
             <ArrowDown className="w-3.5 h-3.5" />

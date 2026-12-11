@@ -139,7 +139,7 @@ export const WiseBentoCapabilities: React.FC<WiseBentoCapabilitiesProps> = ({ on
                   <Smartphone className="w-5 h-5" />
                 </div>
                 <div className="flex items-center gap-2">
-                  <span className="text-[11px] font-bold text-slate-700 bg-slate-100 px-2.5 py-0.5 rounded-[4px] border border-slate-200/80">
+                  <span className="text-[11px] font-bold text-[#202B61]/85 bg-slate-100 px-2.5 py-0.5 rounded-[4px] border border-slate-200/80">
                     60 FPS Native
                   </span>
                   <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover:text-[#202B61] group-hover:scale-125 transition-transform" />
@@ -159,15 +159,15 @@ export const WiseBentoCapabilities: React.FC<WiseBentoCapabilitiesProps> = ({ on
             {/* Micro-UI Mobile Sync Card */}
             <div className="p-3.5 rounded-[4px] bg-slate-50 border border-slate-200/80 space-y-2">
               <div className="flex items-center justify-between text-xs">
-                <span className="font-semibold text-slate-800 flex items-center gap-1.5">
+                <span className="font-semibold text-[#202B61]/85 flex items-center gap-1.5">
                   <Activity className="w-3.5 h-3.5 text-emerald-500" />
                   Real-Time Offline Data Sync
                 </span>
-                <span className="text-[10px] font-bold text-slate-500 bg-white px-2 py-0.5 rounded-[4px] border border-slate-200">
+                <span className="text-[10px] font-bold text-[#202B61]/70 bg-white px-2 py-0.5 rounded-[4px] border border-slate-200">
                   SQLite
                 </span>
               </div>
-              <p className="text-[11px] text-slate-500">
+              <p className="text-[11px] text-[#202B61]/70">
                 Automatic background synchronization when network reconnects. Zero lost user data.
               </p>
             </div>
@@ -204,7 +204,7 @@ export const WiseBentoCapabilities: React.FC<WiseBentoCapabilitiesProps> = ({ on
             {/* Micro-UI AI Pipeline Visual */}
             <div className="p-3.5 rounded-[4px] bg-slate-50 border border-slate-200/80 space-y-2">
               <div className="flex items-center justify-between text-xs">
-                <span className="font-semibold text-slate-800 flex items-center gap-1.5">
+                <span className="font-semibold text-[#202B61]/85 flex items-center gap-1.5">
                   <Zap className="w-3.5 h-3.5 text-amber-500" />
                   RAG Pipeline Architecture
                 </span>
@@ -212,7 +212,7 @@ export const WiseBentoCapabilities: React.FC<WiseBentoCapabilitiesProps> = ({ on
                   Private VPC
                 </span>
               </div>
-              <div className="flex items-center gap-1 text-[11px] text-slate-600 font-mono overflow-x-auto">
+              <div className="flex items-center gap-1 text-[11px] text-[#202B61]/85 font-mono overflow-x-auto">
                 <span className="bg-white px-2 py-0.5 rounded-[4px] border border-slate-200">Doc Chunk</span>
                 <span>→</span>
                 <span className="bg-white px-2 py-0.5 rounded-[4px] border border-slate-200">Vector Embed</span>
@@ -253,7 +253,7 @@ export const WiseBentoCapabilities: React.FC<WiseBentoCapabilitiesProps> = ({ on
             {/* Micro-UI Cloud Health Bar */}
             <div className="p-3.5 rounded-[4px] bg-slate-50 border border-slate-200/80 space-y-2">
               <div className="flex items-center justify-between text-xs">
-                <span className="font-semibold text-slate-800 flex items-center gap-1.5">
+                <span className="font-semibold text-[#202B61]/85 flex items-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5 text-[#202B61]" />
                   Multi-Region Infrastructure Health
                 </span>
@@ -264,11 +264,11 @@ export const WiseBentoCapabilities: React.FC<WiseBentoCapabilitiesProps> = ({ on
               <div className="grid grid-cols-3 gap-2 text-[11px] pt-1">
                 <div className="bg-white p-2 rounded-[4px] border border-slate-200 text-center">
                   <span className="text-slate-400 block text-[9px]">AWS DUBAI (ME-CENTRAL-1)</span>
-                  <span className="font-bold text-slate-800">12ms latency</span>
+                  <span className="font-bold text-[#202B61]/85">12ms latency</span>
                 </div>
                 <div className="bg-white p-2 rounded-[4px] border border-slate-200 text-center">
                   <span className="text-slate-400 block text-[9px]">AWS MUMBAI (AP-SOUTH-1)</span>
-                  <span className="font-bold text-slate-800">18ms latency</span>
+                  <span className="font-bold text-[#202B61]/85">18ms latency</span>
                 </div>
                 <div className="bg-white p-2 rounded-[4px] border border-slate-200 text-center">
                   <span className="text-slate-400 block text-[9px]">FAILOVER AUTOMATION</span>

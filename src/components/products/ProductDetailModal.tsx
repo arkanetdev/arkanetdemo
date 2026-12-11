@@ -84,7 +84,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
         exit={{ opacity: 0, scale: 0.96, y: 15 }}
         transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
         onClick={(e) => e.stopPropagation()}
-        className="relative w-full max-w-4xl max-h-[92dvh] bg-white rounded-[4px] border border-slate-200/90 shadow-2xl z-50 overflow-hidden flex flex-col text-left text-slate-800"
+        className="relative w-full max-w-4xl max-h-[92dvh] bg-white rounded-[4px] border border-slate-200/90 shadow-2xl z-50 overflow-hidden flex flex-col text-left text-[#202B61]/85"
       >
           {/* Header Bar */}
           <div className="flex items-center justify-between px-4 sm:px-6 py-3.5 sm:py-4 border-b border-slate-200/80 bg-slate-50/80 shrink-0">
@@ -108,8 +108,8 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                     {product.pricingType === "free" ? "Free Product" : `Paid (${product.priceBadgeText})`}
                   </span>
                 </div>
-                <div className="flex items-center gap-1.5 sm:gap-2 pt-0.5 text-[11px] sm:text-xs text-slate-500 truncate">
-                  <span className="font-semibold text-slate-700 truncate">{product.category}</span>
+                <div className="flex items-center gap-1.5 sm:gap-2 pt-0.5 text-[11px] sm:text-xs text-[#202B61]/70 truncate">
+                  <span className="font-semibold text-[#202B61]/85 truncate">{product.category}</span>
                   <span>•</span>
                   <div className="flex items-center text-amber-500 font-bold shrink-0">
                     <Star className="w-3 sm:w-3.5 h-3 sm:h-3.5 fill-amber-400 stroke-amber-400 mr-0.5" />
@@ -188,11 +188,11 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                     </span>
                   </div>
 
-                  <p className="text-xs text-slate-600 leading-relaxed font-sans">
+                  <p className="text-xs text-[#202B61]/85 leading-relaxed font-sans">
                     Experience {product.name} in a live interactive sandbox environment with full UI workflows before making any commitment.
                   </p>
 
-                  <ul className="space-y-1.5 text-xs text-slate-700 font-sans pt-1">
+                  <ul className="space-y-1.5 text-xs text-[#202B61]/85 font-sans pt-1">
                     <li className="flex items-center gap-2">
                       <CheckCircle2 className="w-3.5 h-3.5 text-blue-600 shrink-0" />
                       <span>Instant cloud sandbox with zero installation</span>
@@ -240,12 +240,12 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                     <span className="font-heading font-black text-xl text-[#202B61]">
                       {product.priceBadgeText}
                     </span>
-                    <span className="text-[11px] text-slate-500 font-medium">
+                    <span className="text-[11px] text-[#202B61]/70 font-medium">
                       {product.freeTrial || "Production tier"}
                     </span>
                   </div>
 
-                  <ul className="space-y-1.5 text-xs text-slate-700 font-sans pt-1">
+                  <ul className="space-y-1.5 text-xs text-[#202B61]/85 font-sans pt-1">
                     {product.pricingType === "free" ? (
                       <>
                         <li className="flex items-center gap-2">
@@ -309,17 +309,17 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
               <h4 className="font-heading font-extrabold text-base sm:text-lg text-[#202B61]">
                 {product.tagline}
               </h4>
-              <p className="font-sans text-sm text-slate-600 leading-relaxed font-normal">
+              <p className="font-sans text-sm text-[#202B61]/85 leading-relaxed font-normal">
                 {product.description}
               </p>
             </div>
 
             {/* Key Features & Architecture Checklist */}
             <div className="space-y-3">
-              <h5 className="font-heading font-bold text-xs uppercase tracking-wider text-slate-500">
+              <h5 className="font-heading font-bold text-xs uppercase tracking-wider text-[#202B61]/70">
                 Key Features &amp; Capabilities
               </h5>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-slate-700">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-[#202B61]/85">
                 {product.features.map((feature, fIdx) => (
                   <div key={fIdx} className="flex items-start gap-2.5 p-3 rounded-[4px] bg-slate-50 border border-slate-100">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -331,14 +331,14 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
 
             {/* Tech Stack Chips */}
             <div className="space-y-2 pt-1">
-              <h5 className="font-heading font-bold text-xs uppercase tracking-wider text-slate-500">
+              <h5 className="font-heading font-bold text-xs uppercase tracking-wider text-[#202B61]/70">
                 Technology Stack &amp; Compatibility
               </h5>
               <div className="flex flex-wrap items-center gap-1.5">
                 {product.techStack.map((tech) => (
                   <span
                     key={tech}
-                    className="px-3 py-1 rounded-[4px] bg-slate-100 text-xs font-semibold text-slate-700 border border-slate-200"
+                    className="px-3 py-1 rounded-[4px] bg-slate-100 text-xs font-semibold text-[#202B61]/85 border border-slate-200"
                   >
                     {tech}
                   </span>
@@ -350,7 +350,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
 
           {/* Footer Bar */}
           <div className="flex flex-wrap items-center justify-between gap-3 px-6 py-4 border-t border-slate-200 bg-slate-50">
-            <div className="flex items-center gap-2 text-xs text-slate-600">
+            <div className="flex items-center gap-2 text-xs text-[#202B61]/85">
               <ShieldCheck className="w-4 h-4 text-emerald-600" />
               <span className="font-medium">Verified by Arkanet Architecture Review Board</span>
             </div>
@@ -359,7 +359,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
               <button
                 type="button"
                 onClick={onClose}
-                className="px-4 py-2 rounded-[4px] border border-slate-200 text-slate-700 font-bold text-xs hover:bg-slate-100 transition-colors cursor-pointer"
+                className="px-4 py-2 rounded-[4px] border border-slate-200 text-[#202B61]/85 font-bold text-xs hover:bg-slate-100 transition-colors cursor-pointer"
               >
                 Close
               </button>

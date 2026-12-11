@@ -1,5 +1,5 @@
 IMAGES STILL NEEDED — ARKANET CAPABILITY PAGES
-Total: 40 images
+Total: 35 images
 
 HOW TO NAME YOUR FILES: save each image with the name shown in [brackets],
 for example  website-1.png . Then I can place every image automatically.
@@ -11,14 +11,7 @@ Photorealistic editorial photography, modern Dubai tech office, deep navy blue (
 
 ============================================================
 
-PART A — FEATURE IMAGES FOR 4 MENU CAPABILITIES (20 images)
-
-VOICE AI & IVR SYSTEMS
-[voice-ai-1] Conversational IVR with natural speech — A customer at home speaks naturally on a smartphone, a subtle sound-wave graphic glowing near the phone, relaxed expression as they get an instant answer. Warm, easy.
-[voice-ai-2] Multilingual voice AI — A hospital or logistics help-line scene: several callers of different backgrounds on phones, connected by soft waveform lines to one central voice assistant. Inclusive, global.
-[voice-ai-3] Intelligent routing & callback scheduling — A contact-centre supervisor views a dashboard showing calls being routed to agents and a "callback scheduled" queue instead of waiting times. Calm, efficient.
-[voice-ai-4] CRM integration & call transcription — An agent with a headset reviews a laptop showing a call transcript, highlighted action items and a customer record auto-updated. Productive, organised.
-[voice-ai-5] Showcase: Intelligent multilingual voice AI — Wide cinematic shot of a modern contact centre with few calm agents, a large wall screen showing live call volume handled by voice AI, sound-wave visuals in navy and red light.
+PART A — FEATURE IMAGES FOR 3 MENU CAPABILITIES (15 images)
 
 DIGITAL MARKETING
 [digital-marketing-1] Paid search & social performance ads — A performance marketer's laptop shows an ad campaign dashboard with cost-per-lead dropping and conversions rising; a phone beside it shows a social ad in a feed. Data-driven, late-afternoon light.

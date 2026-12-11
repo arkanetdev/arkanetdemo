@@ -1,19 +1,12 @@
 NEW IMAGE PROMPTS — ARKANET CAPABILITY PAGES
-Total: 40 images
+Total: 35 images
 
 Every prompt is complete: copy the whole line after the file name and paste it.
 Save each image with the file name in [brackets], e.g. cloud-devops-1.png
 
 ======================================================================
 
-PART A — FEATURE IMAGES, 4 MENU CAPABILITIES (20 images)
-
-VOICE AI & IVR SYSTEMS
-[voice-ai-1] A customer at home speaking naturally into a smartphone, a soft sound-wave glow near the phone, relaxed expression as the call is answered instantly. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[voice-ai-2] Three people of different backgrounds in different places on phone calls, linked by soft glowing waveform lines to one central voice assistant icon. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[voice-ai-3] A contact-centre supervisor viewing a dashboard where calls are routed to agents and a callback-scheduled queue replaces waiting times. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[voice-ai-4] An agent wearing a headset reviewing a laptop showing a call transcript with highlighted action items and a customer record updating automatically. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[voice-ai-5] A calm modern contact centre with a few agents, a large wall screen showing live call volume handled by voice AI with glowing sound-wave visuals. Photorealistic cinematic photo, 16:9 wide, modern Dubai tech environment, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+PART A — FEATURE IMAGES, 3 MENU CAPABILITIES (15 images)
 
 DIGITAL MARKETING
 [digital-marketing-1] A performance marketer at a laptop showing an ad campaign dashboard with cost-per-lead falling and conversions rising, a phone beside it showing a social ad in a feed. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.

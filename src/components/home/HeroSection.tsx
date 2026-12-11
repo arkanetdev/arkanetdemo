@@ -12,18 +12,17 @@ export const HeroSection: React.FC<HeroSectionProps> = () => {
       id="home"
       className="relative w-full h-[100vh] h-[100dvh] flex flex-col justify-center items-center bg-white text-[#202B61] select-none py-12 sm:py-14 lg:py-16 px-4 sm:px-8 lg:px-12 overflow-hidden font-sans"
     >
-      {/* ── CINEMATIC AMBIENT BACKGROUND (ARCHITECTURAL GLASS & INNOVATION STRUCTURE) ── */}
+      {/* ── CINEMATIC AMBIENT VIDEO BACKGROUND ── */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-        {/* Monumental Global Architectural Glass & Innovation Structure */}
-        <img
-          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2400&auto=format&fit=crop"
-          alt="Arkanet Digital Architecture & Global Enterprise"
-          className="w-full h-full object-cover opacity-60 sm:opacity-65 brightness-105 saturate-110 pointer-events-none"
-          loading="eager"
+        <video
+          src="/assets/arkanet_top_bottom.mp4"
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="auto"
+          className="w-full h-full object-cover pointer-events-none"
         />
-
-        {/* Consistent full-bleed gradient overlay for high text readability */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/55 to-white/90 pointer-events-none" />
       </div>
 
       {/* ── PURE EDITORIAL HEADLINE & SUBTITLE (ZERO MICRO-ELEMENTS, ZERO WAVES, ZERO CLUTTER) ── */}

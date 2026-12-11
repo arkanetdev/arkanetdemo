@@ -1,5 +1,5 @@
 IMAGES STILL NEEDED — ARKANET CAPABILITY PAGES
-Total: 90 images
+Total: 65 images
 
 HOW TO NAME YOUR FILES: save each image with the name shown in [brackets],
 for example  website-1.png . Then I can place every image automatically.
@@ -11,42 +11,7 @@ Photorealistic editorial photography, modern Dubai tech office, deep navy blue (
 
 ============================================================
 
-PART A — FEATURE IMAGES FOR 14 MENU CAPABILITIES (70 images)
-
-WEBSITE DEVELOPMENT
-[website-1] Websites built for performance & speed — A developer at a sleek desk watches a laptop showing a website speed report with three large green score gauges and a loading-time chart, a fast-loading corporate homepage open on a second monitor. Focused, high-performance mood.
-[website-2] Web applications & customer dashboards — A business user on a wide monitor works in an interactive web dashboard with live charts, a customer table and filters, a colleague leaning in to point at a rising graph. Bright, modern office.
-[website-3] CMS builds with editor-friendly models — A marketing team member edits a web page in a clean, visual content editor on a laptop, dragging a content block into place while a live preview updates beside it. Easy, confident, no-code mood.
-[website-4] Multilingual & RTL-ready builds — Two screens side by side show the same elegant website, one in English left-to-right and one mirrored in Arabic right-to-left layout (script shapes blurred, not readable). A designer compares them. Global, polished.
-[website-5] Showcase: Fast, accessible websites that convert — Wide cinematic shot of a responsive website shown across a large desktop monitor, a laptop, a tablet and a phone on a clean desk, all in one consistent navy-and-white design, a developer team discussing it in the background.
-
-MOBILE APP DEVELOPMENT
-[mobile-app-1] iOS and Android cross-platform builds — Hands hold an iPhone and an Android phone side by side showing the same smooth, modern app interface, a developer's laptop with code softly blurred behind. Crisp, premium product shot.
-[mobile-app-2] Offline-first sync & background tasks — A field technician in a warehouse or outdoor site uses a rugged smartphone app showing a "saved offline, will sync" status icon, no signal bars visible. Practical, reliable, real-world setting.
-[mobile-app-3] Push notifications & in-app payments — Close-up of a smartphone showing a friendly push notification sliding in and an in-app checkout screen with a fingerprint/face-ID confirmation. A coffee shop table softly blurred. Smooth, secure moment.
-[mobile-app-4] Store submission & post-launch CI/CD — A mobile developer at a dual monitor setup: one screen shows an automated release pipeline with green ticks, the other shows a crash-free rate and app download analytics. Calm, launch-day confidence.
-[mobile-app-5] Showcase: One codebase, two app stores — Wide cinematic shot of a mobile team in a modern studio, a large screen showing app screens for iPhone and Android in one consistent design, several test phones arranged on the table. Navy tones with warm red accents.
-
-SAAS PRODUCT DEVELOPMENT
-[saas-1] Multi-tenant data isolation — A cloud architect studies a large monitor showing a clean diagram of separate customer data compartments connected to one platform, each sealed with a small lock icon. Secure, structured mood.
-[saas-2] Subscription billing & usage metering — A SaaS founder reviews a billing dashboard on a laptop: subscription plan tiers, a monthly recurring revenue chart climbing, and a usage meter. Startup office, optimistic mood.
-[saas-3] White-label & custom domains — Three laptops on a table each show the same software platform in a different company colour scheme and branding (no readable logos). A product manager compares them. Flexible, enterprise-ready.
-[saas-4] Admin consoles & onboarding flows — A new user on a laptop goes through a friendly step-by-step onboarding screen with a progress bar, while an admin on a second screen views a tenant management console. Welcoming, effortless.
-[saas-5] Showcase: Scalable multi-tenant SaaS architecture — Wide cinematic shot of a modern SaaS team workspace, a large wall screen showing a growing customer count and a scalable cloud architecture visual, engineers collaborating at desks below.
-
-E-COMMERCE & SHOPIFY
-[ecommerce-1] Custom Shopify & headless storefronts — A shopper browses a beautiful, fast fashion storefront on a smartphone, large product images and a smooth add-to-cart button. A laptop shows the same store's desktop version. Premium retail mood.
-[ecommerce-2] Product catalogue & inventory architecture — An e-commerce manager reviews a product catalogue dashboard with variant grids (sizes, colours), stock levels per warehouse and pricing rules on a large monitor. Organised, in control.
-[ecommerce-3] Regional payment gateways & BNPL — Close-up of a phone checkout screen offering card payment and a "pay in 4 instalments" option, a hand ready to tap. A shopping bag and card on the table. Easy, trustworthy checkout.
-[ecommerce-4] Platform migration with zero SEO loss — A developer watches a migration dashboard showing products and pages moving from an old store to a new one, a progress bar near complete and a green "rankings stable" chart. Calm, controlled transition.
-[ecommerce-5] Showcase: Storefronts engineered to convert & scale — Wide cinematic shot of an e-commerce operations room: a big screen showing live orders, a sales graph rising and a map of deliveries, packed parcels on a shelf behind. Energetic, successful.
-
-PORTAL DEVELOPMENT
-[portal-1] Customer & client portals — A client at a laptop logs into a clean self-service portal showing project status cards, an invoice list and a download button. Professional home-office setting, relaxed and informed.
-[portal-2] Vendor & partner ecosystem portals — A supplier in a warehouse office uploads compliance documents into a partner portal on a desktop, a purchase-order tracker visible on screen. Collaborative B2B mood.
-[portal-3] Employee & operations portals — An employee uses an internal company portal on a laptop showing HR requests, expense approvals and a document library, colleagues working in a bright open office behind.
-[portal-4] Audit logging & compliance dashboards — A compliance officer reviews a dashboard with a detailed activity timeline, user permission levels and a green "compliant" status shield. Secure, precise, trustworthy.
-[portal-5] Showcase: Secure, scalable portal architecture — Wide cinematic shot of different users — a client, a vendor and an employee — each on their own device, connected by subtle glowing lines to one central secure portal shown on a large screen. Navy tones, red accents.
+PART A — FEATURE IMAGES FOR 9 MENU CAPABILITIES (45 images)
 
 CLOUD & DEVOPS
 [cloud-devops-1] Multi-cloud architecture & provisioning — A cloud engineer at a curved monitor viewing an infrastructure map with connected cloud regions and server clusters, a server room visible through glass behind. Technical, powerful.

@@ -1,26 +1,12 @@
 NEW IMAGE PROMPTS — ARKANET CAPABILITY PAGES
-Total: 65 images
+Total: 55 images
 
 Every prompt is complete: copy the whole line after the file name and paste it.
 Save each image with the file name in [brackets], e.g. cloud-devops-1.png
 
 ======================================================================
 
-PART A — FEATURE IMAGES, 9 MENU CAPABILITIES (45 images)
-
-CLOUD & DEVOPS
-[cloud-devops-1] A cloud engineer at a curved ultrawide monitor studying a clean infrastructure map of connected cloud regions and server clusters, a glass wall to a server room glowing behind him. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[cloud-devops-2] A DevOps engineer watching a deployment pipeline on screen where each stage turns green one after another, a terminal with container status beside it, relaxed confident posture. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[cloud-devops-3] A dim operations room with a large monitoring wall of live server graphs and log streams, one engineer with a headset calmly resolving a single amber alert. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[cloud-devops-4] A cloud architect and a colleague reviewing a dashboard with a high security score shield and a monthly cost chart trending down, the colleague taking notes on a tablet. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[cloud-devops-5] A modern data-centre aisle of glowing server racks in navy light with soft red accents, an engineer with a tablet walking through, reliable always-on mood. Photorealistic cinematic photo, 16:9 wide, modern Dubai tech environment, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-
-APPLIED AI & ML
-[applied-ai-1] A data scientist at a large monitor reviewing a demand forecast chart with a shaded prediction band stretching into the future and one highlighted risk spike. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[applied-ai-2] A shopper on a sofa scrolling a phone app with a personalised product carousel, a softly blurred laptop behind showing recommendation analytics. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[applied-ai-3] A desk scanner reading a printed invoice while the monitor beside it shows the document with highlighted fields flowing neatly into a structured table. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[applied-ai-4] An ML engineer watching a model accuracy chart over time, a drift warning followed by an automatic retraining job finishing with a green tick. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
-[applied-ai-5] An AI team in a modern lab-office, a large screen showing a glowing neural-network visual next to clear business result charts, engineers discussing it. Photorealistic cinematic photo, 16:9 wide, modern Dubai tech environment, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.
+PART A — FEATURE IMAGES, 7 MENU CAPABILITIES (35 images)
 
 CONVERSATIONAL AI & AGENTS
 [conversational-ai-1] An employee asking an AI assistant a question on a laptop, the answer appearing with small source cards from company documents beside it, bright office. Photorealistic editorial photo, 4:3, modern Dubai tech office, deep navy blue (#202B61) and white palette with a subtle warm red accent light, soft natural light, shallow depth of field, premium and clean, no readable text, no logos, no watermarks.

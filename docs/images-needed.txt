@@ -1,5 +1,5 @@
 IMAGES STILL NEEDED — ARKANET CAPABILITY PAGES
-Total: 65 images
+Total: 55 images
 
 HOW TO NAME YOUR FILES: save each image with the name shown in [brackets],
 for example  website-1.png . Then I can place every image automatically.
@@ -11,21 +11,7 @@ Photorealistic editorial photography, modern Dubai tech office, deep navy blue (
 
 ============================================================
 
-PART A — FEATURE IMAGES FOR 9 MENU CAPABILITIES (45 images)
-
-CLOUD & DEVOPS
-[cloud-devops-1] Multi-cloud architecture & provisioning — A cloud engineer at a curved monitor viewing an infrastructure map with connected cloud regions and server clusters, a server room visible through glass behind. Technical, powerful.
-[cloud-devops-2] Automated CI/CD & container deployments — A DevOps engineer watches a deployment pipeline on screen with stages turning green one by one, a terminal window with container status beside it. Fast, automated, confident.
-[cloud-devops-3] Real-time monitoring & log aggregation — A large monitoring wall in a dim operations room showing live server performance graphs, log streams and one alert being resolved. An engineer with a headset watches calmly.
-[cloud-devops-4] Security hardening & cost optimization — A cloud architect reviews a dashboard showing a security score shield and a cost graph trending down, a colleague taking notes. Smart, efficient, secure mood.
-[cloud-devops-5] Showcase: Infrastructure built to stay live under load — Wide cinematic shot of a modern data centre aisle with glowing server racks in navy light and soft red accents, an engineer with a tablet walking through. Reliable, always-on.
-
-APPLIED AI & ML
-[applied-ai-1] Predictive models for demand & risk — A data scientist reviews a forecasting chart on a large monitor with a shaded prediction band extending into the future and a highlighted risk alert. Analytical, forward-looking mood.
-[applied-ai-2] Personalization & recommendation engines — A shopper scrolls a phone app showing a "recommended for you" product carousel, while a monitor in the background shows the recommendation engine's analytics. Smart, personal.
-[applied-ai-3] Computer vision & document OCR — A camera-equipped scanner reads an invoice on a desk, a monitor beside it showing the document with highlighted extracted fields flowing into a clean table. Precise, automated.
-[applied-ai-4] Production MLOps & model retraining — An ML engineer watches a model performance dashboard showing accuracy over time, a drift alert and an automatic retraining job completing with a green tick. Reliable, controlled.
-[applied-ai-5] Showcase: Applied machine learning that delivers outcomes — Wide cinematic shot of an AI team in a modern lab-office, a large screen showing a neural-network-inspired visual next to business result charts, engineers discussing. Navy with red accents.
+PART A — FEATURE IMAGES FOR 7 MENU CAPABILITIES (35 images)
 
 CONVERSATIONAL AI & AGENTS
 [conversational-ai-1] Retrieval-augmented AI grounded in your data — An employee asks a question to an AI assistant on a laptop; the chat answer appears with small source cards from company documents beside it. Bright office, trustworthy and helpful.

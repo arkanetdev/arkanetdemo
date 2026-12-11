@@ -1767,7 +1767,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
       {
         title: "Self-service badge printing kiosks",
         description: "Integration with thermal badge printers for automated attendee check-in and custom badge printing.",
-        image: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=1600&auto=format&fit=crop",
+        image: "/assets/images/capabilities/event-management-ticketing-3.jpg",
         imagePosition: "left",
       },
       {
@@ -1899,7 +1899,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
       {
         title: "Biometric & RFID attendance hardware sync",
         description: "Real-time attendance capture connecting door turnstiles and biometric terminals directly to HR database logs.",
-        image: "/assets/images/capabilities/biometric-fingerprint-scanner.png",
+        image: "/assets/images/capabilities/hr-attendance-access-control-1.jpg",
         imagePosition: "left",
       },
       {
@@ -2138,7 +2138,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
       {
         title: "Packaging & environmental design",
         description: "Physical packaging design, retail signage, and event booth visual assets.",
-        image: "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?q=80&w=1600&auto=format&fit=crop",
+        image: "/assets/images/capabilities/brand-identity-creative-4.jpg",
         imagePosition: "right",
       },
     ],
@@ -2419,7 +2419,7 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
       {
         title: "Security patching & framework updates",
         description: "Routine dependency updates, security vulnerability patching, and database maintenance.",
-        image: "/assets/images/capabilities/soc-monitoring-video-wall.png",
+        image: "/assets/images/capabilities/maintenance-support-retainers-2.jpg",
         imagePosition: "right",
       },
       {

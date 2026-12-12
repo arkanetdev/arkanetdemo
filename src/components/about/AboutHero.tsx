@@ -6,15 +6,46 @@ export function AboutHero() {
   return (
     <section className="relative w-full h-[100vh] h-[100dvh] flex flex-col justify-center items-center bg-white text-[#202B61] select-none py-16 sm:py-20 lg:py-24 px-4 sm:px-8 lg:px-12 border-b border-slate-200/80 overflow-hidden font-sans">
       
-      {/* Cinematic Ambient Background */}
-      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+      {/* Soft aurora background: drifting brand-colour light on white */}
+      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden bg-[#fbfcfe]">
+        <div className="about-aurora absolute -top-[25%] -right-[10%] w-[60vw] h-[60vw] rounded-full bg-[#202B61]/[0.10] blur-[120px]" />
+        <div className="about-aurora-slow absolute -bottom-[30%] -left-[10%] w-[55vw] h-[55vw] rounded-full bg-[#5b6fd6]/[0.10] blur-[120px]" />
+        <div className="about-aurora absolute top-[15%] left-[30%] w-[30vw] h-[30vw] rounded-full bg-[#D72229]/[0.05] blur-[110px]" />
+
+        {/* Large, faint Arkanet mark blended into the light */}
         <img
-          src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=2400&q=85"
-          alt="Arkanet Team & Engineering Workspace"
-          className="w-full h-full object-cover opacity-50 brightness-105 saturate-110"
-          loading="eager"
+          src="/assets/images/arkanet-logo-transparent.png"
+          alt=""
+          aria-hidden="true"
+          className="absolute right-[4vw] top-1/2 -translate-y-1/2 w-[34vw] max-w-[580px] opacity-[0.07] blur-[1px]"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/60 to-white/90 pointer-events-none" />
+
+        {/* Left: dotted map linking Dubai and Kerala */}
+        <img
+          src="/assets/images/bg/about-map-dubai-kerala.svg"
+          alt=""
+          aria-hidden="true"
+          className="hidden md:block absolute left-[1vw] top-1/2 -translate-y-1/2 w-[22vw] max-w-[420px]"
+        />
+
+        {/* very faint fine grid, fading out at the edges */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0"
+          style={{
+            backgroundImage: "radial-gradient(rgba(32,43,97,0.10) 1px, transparent 1.2px)",
+            backgroundSize: "32px 32px",
+            WebkitMaskImage: "radial-gradient(ellipse at center, black 30%, transparent 75%)",
+            maskImage: "radial-gradient(ellipse at center, black 30%, transparent 75%)",
+          }}
+        />
+
+        <style>{`
+          @keyframes aboutDrift { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(-3%,4%) scale(1.06); } }
+          .about-aurora { animation: aboutDrift 18s ease-in-out infinite; }
+          .about-aurora-slow { animation: aboutDrift 26s ease-in-out infinite reverse; }
+          @media (prefers-reduced-motion: reduce) { .about-aurora, .about-aurora-slow { animation: none; } }
+        `}</style>
       </div>
 
       {/* Hero Content */}

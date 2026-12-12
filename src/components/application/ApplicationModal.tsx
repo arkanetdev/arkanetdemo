@@ -79,7 +79,7 @@ export const ApplicationModal: React.FC<ApplicationModalProps> = ({
               onClose();
               onOpenContact();
             }}
-            className="shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-[4px] bg-[#202B61] text-white font-sans font-bold text-xs sm:text-sm hover:bg-[#151E48] transition-all cursor-pointer shadow-xs active:scale-95"
+            className="shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-[4px] bg-[#202B61] text-white font-sans font-bold text-xs sm:text-sm hover:bg-[#202B61] transition-all cursor-pointer shadow-xs active:scale-95"
           >
             <span>Request Custom Build</span>
             <ArrowUpRight className="w-4 h-4" />
@@ -280,7 +280,7 @@ export const ApplicationModal: React.FC<ApplicationModalProps> = ({
               onClose();
               onOpenContact();
             }}
-            className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-[4px] bg-[#202B61] text-white font-sans font-bold text-xs hover:bg-[#151E48] transition-all cursor-pointer shadow-xs ml-auto"
+            className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-[4px] bg-[#202B61] text-white font-sans font-bold text-xs hover:bg-[#202B61] transition-all cursor-pointer shadow-xs ml-auto"
           >
             <span>Request Custom Build &amp; Source</span>
             <ArrowUpRight className="w-3.5 h-3.5" />

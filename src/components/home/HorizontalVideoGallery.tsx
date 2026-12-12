@@ -33,7 +33,7 @@ const ARKANET_PROJECTS: ArkanetProjectCard[] = [
     ctaText: "Our Process",
     videoSrc: "https://assets.mixkit.co/videos/preview/mixkit-code-animation-on-a-computer-screen-41544-large.mp4",
     poster: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1200&auto=format&fit=crop",
-    bgGradient: "from-[#1b2545] to-[#202B61]",
+    bgGradient: "from-[#202B61] to-[#202B61]",
   },
   {
     id: "sussex-taps",

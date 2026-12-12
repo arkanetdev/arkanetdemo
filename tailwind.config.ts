@@ -11,10 +11,10 @@ const config: Config = {
       colors: {
         navy: {
           DEFAULT: "#202B61",
-          dark: "#161e47",
-          mid: "#2a3980",
-          bright: "#1d4ed8",
-          hover: "#1740b3",
+          dark: "#202B61",
+          mid: "#202B61",
+          bright: "#202B61",
+          hover: "#202B61",
           faint: "#8891a3",
           muted: "#aab4c8",
         },

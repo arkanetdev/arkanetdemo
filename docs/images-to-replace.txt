@@ -1,0 +1,16 @@
+IMAGES STILL TO REPLACE (leftover Gemini star after cleanup)
+Keep the SAME file name and location.
+
+--- Watermarked (10) ---
+public/assets/images/capabilities/cloud-devops-hosting-hero-bg.jpg
+public/assets/images/capabilities/event-management-ticketing-2.jpg
+public/assets/images/capabilities/event-management-ticketing-3.jpg
+public/assets/images/capabilities/event-management-ticketing-5.jpg
+public/assets/images/capabilities/hr-attendance-access-control-1.jpg
+public/assets/images/capabilities/hr-attendance-access-control-2.jpg
+public/assets/images/capabilities/maintenance-support-retainers-5.jpg
+public/assets/images/capabilities/retail-mall-automation-3.jpg
+public/assets/images/capabilities/voice-ai-ivr-systems-2.jpg
+public/assets/images/capabilities/voice-ai-ivr-systems-5.jpg
+
+--- Possibly (0) ---

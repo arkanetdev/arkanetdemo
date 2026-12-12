@@ -196,9 +196,9 @@ export const ProstackHeroInteractiveBg: React.FC = () => {
   return (
     <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden select-none">
       {/* 1. Atmospheric Ambient Gradients */}
-      <div className="absolute -top-32 right-1/4 w-[750px] h-[550px] bg-gradient-to-b from-[#202B61]/[0.05] via-[#3B82F6]/[0.03] to-transparent rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute -top-32 right-1/4 w-[750px] h-[550px] bg-gradient-to-b from-[#202B61]/[0.05] via-[#202B61]/[0.03] to-transparent rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute top-1/2 -right-20 w-[600px] h-[600px] bg-gradient-to-br from-[#202B61]/[0.04] to-transparent rounded-full blur-[150px] pointer-events-none" />
-      <div className="absolute -bottom-24 -left-20 w-[550px] h-[500px] bg-gradient-to-tr from-[#3B82F6]/[0.03] to-transparent rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute -bottom-24 -left-20 w-[550px] h-[500px] bg-gradient-to-tr from-[#202B61]/[0.03] to-transparent rounded-full blur-[140px] pointer-events-none" />
 
       {/* 2. Micro Dot Grid Background with Smooth Mask */}
       <div

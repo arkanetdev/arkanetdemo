@@ -99,8 +99,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
       avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop",
     },
     logo: "/assets/images/arkanet-icon-clean.png",
-    previewImage: "/assets/images/products/orbit-1-dashboard.png",
+    previewImage: "/assets/images/products/orbit-showcase.webp",
     screenshots: [
+      "/assets/images/products/orbit-showcase.webp",
       "/assets/images/products/orbit-1-dashboard.png",
       "/assets/images/products/orbit-2-tasks.png",
       "/assets/images/products/orbit-3-task-detail.png",
@@ -145,9 +146,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
       avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop",
     },
     logo: "/assets/images/arkanet-icon.png",
-    previewImage: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop",
+    previewImage: "/assets/images/products/neuraldesk-showcase.webp",
     screenshots: [
-      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop",
+      "/assets/images/products/neuraldesk-showcase.webp",
       "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1000&auto=format&fit=crop",
     ],
     features: [
@@ -166,7 +167,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
   },
   {
     id: "arkcloud-gateway",
-    name: "ArkCloud Zero-Trust Gateway",
+    name: "Cloud Zero-Trust Gateway",
     badge: "SECURITY",
     pricingType: "premium",
     priceLabel: "$49",
@@ -184,9 +185,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
       avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200&auto=format&fit=crop",
     },
     logo: "/assets/images/arkanet-icon-dark.png",
-    previewImage: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=1200&auto=format&fit=crop",
+    previewImage: "/assets/images/products/zero-trust-gateway-showcase.webp",
     screenshots: [
-      "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=1200&auto=format&fit=crop",
+      "/assets/images/products/zero-trust-gateway-showcase.webp",
     ],
     features: [
       "Automated SSL termination, certificate rotations, and DDoS mitigation",
@@ -222,9 +223,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
       avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=200&auto=format&fit=crop",
     },
     logo: "/assets/images/arkanet-icon-clean.png",
-    previewImage: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&auto=format&fit=crop",
+    previewImage: "/assets/images/products/devstream-showcase.webp",
     screenshots: [
-      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&auto=format&fit=crop",
+      "/assets/images/products/devstream-showcase.webp",
     ],
     features: [
       "Sub-2-minute container builds with smart layer caching and dependency hashing",
@@ -242,7 +243,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
   },
   {
     id: "arkmetrics-studio",
-    name: "ArkMetrics Studio",
+    name: "Metrics Studio",
     badge: "ANALYTICS",
     pricingType: "premium",
     priceLabel: "$39",
@@ -260,9 +261,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
       avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop",
     },
     logo: "/assets/images/arkanet-icon.png",
-    previewImage: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop",
+    previewImage: "/assets/images/products/metrics-studio-showcase.webp",
     screenshots: [
-      "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop",
+      "/assets/images/products/metrics-studio-showcase.webp",
     ],
     features: [
       "Real-time event streaming pipeline processing up to 100,000 events/sec",
@@ -280,7 +281,7 @@ export const PRODUCTS_DATA: ProductItem[] = [
   },
   {
     id: "ark-validator-cli",
-    name: "ArkValidator CLI",
+    name: "Validator CLI",
     badge: "FREE & OPEN SOURCE",
     pricingType: "free",
     priceLabel: "Free",
@@ -298,9 +299,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
       avatar: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=200&auto=format&fit=crop",
     },
     logo: "/assets/images/arkanet-icon-dark.png",
-    previewImage: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1200&auto=format&fit=crop",
+    previewImage: "/assets/images/products/validator-cli-showcase.webp",
     screenshots: [
-      "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1200&auto=format&fit=crop",
+      "/assets/images/products/validator-cli-showcase.webp",
     ],
     features: [
       "One-command terminal audit: npx @arkanet/validator https://yoursite.com",
@@ -338,8 +339,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
       avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop",
     },
     logo: "/assets/images/arkanet-icon-clean.png",
-    previewImage: "/assets/images/products/liquid-devtools-preview.png",
+    previewImage: "/assets/images/products/liquid-devtools-showcase.webp",
     screenshots: [
+      "/assets/images/products/liquid-devtools-showcase.webp",
       "/assets/images/products/liquid-devtools-preview.png",
       "/assets/images/products/liquid-devtools-schema-hud.png",
       "/assets/images/products/liquid-devtools-inspector.png",
@@ -380,8 +382,9 @@ export const PRODUCTS_DATA: ProductItem[] = [
       avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop",
     },
     logo: "/assets/images/arkanet-icon-clean.png",
-    previewImage: "/assets/images/capabilities/cse-ide-terminal.png",
+    previewImage: "/assets/images/products/gitaudit-showcase.webp",
     screenshots: [
+      "/assets/images/products/gitaudit-showcase.webp",
       "/assets/images/capabilities/cse-ide-terminal.png",
     ],
     features: [

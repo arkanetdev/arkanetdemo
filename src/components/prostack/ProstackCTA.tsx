@@ -40,7 +40,7 @@ export const ProstackCTA: React.FC<ProstackCTAProps> = ({ onOpenBooking }) => {
             href="https://prostack.arkanet.ae/"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2 px-7 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#202B61] text-white hover:bg-[#151E48] font-sans font-bold text-xs sm:text-sm tracking-tight shadow-sm hover:shadow-md active:scale-95 transition-all cursor-pointer"
+            className="inline-flex items-center justify-center gap-2 px-7 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#202B61] text-white hover:bg-[#202B61] font-sans font-bold text-xs sm:text-sm tracking-tight shadow-sm hover:shadow-md active:scale-95 transition-all cursor-pointer"
           >
             <span>Explore Prostack Live</span>
             <ArrowUpRight className="w-4 h-4" />

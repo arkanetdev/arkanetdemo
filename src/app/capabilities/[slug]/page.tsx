@@ -314,7 +314,7 @@ export default function CapabilityDetailPage() {
                 <div className="pt-2">
                   <button
                     onClick={openContact}
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-[4px] bg-[#202B61] text-white hover:bg-[#161e47] text-xs font-bold uppercase tracking-wider transition-all cursor-pointer shadow-none font-sans"
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-[4px] bg-[#202B61] text-white hover:bg-[#202B61] text-xs font-bold uppercase tracking-wider transition-all cursor-pointer shadow-none font-sans"
                   >
                     <span>Discuss Architecture</span>
                     <ArrowUpRight className="w-4 h-4 text-white" />

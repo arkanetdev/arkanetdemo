@@ -182,7 +182,7 @@ export const HomeFeaturedWorkCarousel: React.FC<HomeFeaturedWorkCarouselProps> =
                       <button
                         type="button"
                         onClick={() => handleSelectApp(slide)}
-                        className="inline-flex items-center gap-1.5 font-sans font-bold text-xs sm:text-sm text-[#202B61] hover:text-[#1740b3] transition-colors cursor-pointer group"
+                        className="inline-flex items-center gap-1.5 font-sans font-bold text-xs sm:text-sm text-[#202B61] hover:text-[#202B61] transition-colors cursor-pointer group"
                       >
                         <span>Read More</span>
                         <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
@@ -272,7 +272,7 @@ export const HomeFeaturedWorkCarousel: React.FC<HomeFeaturedWorkCarouselProps> =
           <div>
             <Link
               href="/work"
-              className="inline-flex items-center justify-center px-5 sm:px-6 py-2.5 rounded-[4px] bg-[#202B61] text-white hover:bg-[#151E48] font-sans font-semibold text-xs sm:text-sm tracking-tight shadow-xs hover:shadow-sm active:scale-95 transition-all cursor-pointer"
+              className="inline-flex items-center justify-center px-5 sm:px-6 py-2.5 rounded-[4px] bg-[#202B61] text-white hover:bg-[#202B61] font-sans font-semibold text-xs sm:text-sm tracking-tight shadow-xs hover:shadow-sm active:scale-95 transition-all cursor-pointer"
             >
               <span>Explore all Case Studies</span>
               <ArrowUpRight className="w-3.5 h-3.5 ml-1.5" />

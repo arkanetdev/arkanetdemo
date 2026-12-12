@@ -35,7 +35,7 @@ export const CapabilitiesHero: React.FC = () => {
           <div className="pt-4 flex items-center gap-4">
             <a
               href="#practices"
-              className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-[#202B61] text-white font-heading font-bold text-sm tracking-wide shadow-md hover:bg-[#151E48] hover:shadow-lg transition-all duration-200"
+              className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-[#202B61] text-white font-heading font-bold text-sm tracking-wide shadow-md hover:bg-[#202B61] hover:shadow-lg transition-all duration-200"
             >
               Explore Practices
             </a>

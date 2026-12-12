@@ -34,7 +34,7 @@ export const MidPageCtaBand: React.FC = () => {
               href="https://wa.me/919074104372"
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center justify-center gap-3 bg-[#202B61] hover:bg-[#161e47] text-white font-sans text-base font-semibold py-3.5 px-8 rounded-xl transition-all duration-200 shadow-sm cursor-pointer w-full sm:w-auto"
+              className="group inline-flex items-center justify-center gap-3 bg-[#202B61] hover:bg-[#202B61] text-white font-sans text-base font-semibold py-3.5 px-8 rounded-xl transition-all duration-200 shadow-sm cursor-pointer w-full sm:w-auto"
             >
               <MessageSquare className="w-4 h-4 text-white" />
               <span>WhatsApp</span>

@@ -40,7 +40,7 @@ export const ContactOffices: React.FC = () => {
             href="https://wa.me/919074104372?text=Hi%20Arkanet%20Team,%20I'd%20like%20to%20discuss%20a%20project!"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#202B61] hover:bg-[#161e47] text-white font-bold text-xs sm:text-sm py-3 px-6 rounded-[4px] transition-all cursor-pointer shadow-none hover:shadow-none shrink-0"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#202B61] hover:bg-[#202B61] text-white font-bold text-xs sm:text-sm py-3 px-6 rounded-[4px] transition-all cursor-pointer shadow-none hover:shadow-none shrink-0"
           >
             <MessageCircle className="w-4 h-4 text-emerald-400 shrink-0" />
             <span>Chat on WhatsApp (+91 90741 04372)</span>

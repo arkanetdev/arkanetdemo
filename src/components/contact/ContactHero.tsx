@@ -9,14 +9,27 @@ export function ContactHero() {
       {/* -- CINEMATIC AMBIENT BACKGROUND -- */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <img
-          src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2400&auto=format&fit=crop"
+          src="/assets/images/bg/contact-hero.webp"
           alt="Arkanet Global Engineering Hubs"
-          className="w-full h-full object-cover opacity-50 brightness-105 saturate-105"
+          className="w-full h-full object-cover"
           loading="eager"
         />
 
+        {/* Left-side balance: light dot grid fading out toward the globe */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-y-0 left-0 w-[55%]"
+          style={{
+            backgroundImage: "radial-gradient(rgba(32,43,97,0.16) 1.4px, transparent 1.6px)",
+            backgroundSize: "28px 28px",
+            WebkitMaskImage: "linear-gradient(to right, black 0%, black 35%, transparent 100%)",
+            maskImage: "linear-gradient(to right, black 0%, black 35%, transparent 100%)",
+          }}
+        />
+        <div aria-hidden="true" className="absolute -left-40 top-1/2 -translate-y-1/2 w-[620px] h-[620px] rounded-full bg-[#202B61]/[0.06] blur-3xl" />
+
         {/* Consistent full-bleed gradient overlay (no oval shape) */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/80 via-white/60 to-white/90 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-b from-white/20 via-white/10 to-white/40 pointer-events-none" />
       </div>
 
       {/* -- HERO CONTENT (PERFECTLY CENTERED, FITS EXACTLY IN 1 SCREEN) -- */}

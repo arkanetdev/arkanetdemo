@@ -205,7 +205,7 @@ export const ProductsCatalog: React.FC = () => {
 
                     {/* Product Title & Rating */}
                     <div className="flex items-start justify-between gap-2 pt-0.5">
-                      <h3 className="font-heading font-extrabold text-base sm:text-lg text-[#202B61] leading-snug group-hover:text-[#151E48] transition-colors truncate">
+                      <h3 className="font-heading font-extrabold text-base sm:text-lg text-[#202B61] leading-snug group-hover:text-[#202B61] transition-colors truncate">
                         {product.name}
                       </h3>
                       <div className="flex items-center gap-1 text-amber-500 font-bold text-xs shrink-0 pt-0.5">
@@ -252,7 +252,7 @@ export const ProductsCatalog: React.FC = () => {
                 setSearchQuery("");
                 setActiveCategory("all");
               }}
-              className="px-4 py-2 rounded-[4px] bg-[#202B61] text-white font-heading font-bold text-xs hover:bg-[#151E48] transition-colors cursor-pointer"
+              className="px-4 py-2 rounded-[4px] bg-[#202B61] text-white font-heading font-bold text-xs hover:bg-[#202B61] transition-colors cursor-pointer"
             >
               Reset Filters
             </button>

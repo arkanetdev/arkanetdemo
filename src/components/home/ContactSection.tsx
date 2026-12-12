@@ -256,7 +256,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ hideHeroHeader =
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#202B61] hover:bg-[#161e47] text-white font-bold text-xs uppercase tracking-wider px-7 py-3 rounded-xl transition-all cursor-pointer shadow-md hover:shadow-lg disabled:opacity-70"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#202B61] hover:bg-[#202B61] text-white font-bold text-xs uppercase tracking-wider px-7 py-3 rounded-xl transition-all cursor-pointer shadow-md hover:shadow-lg disabled:opacity-70"
                   >
                     <span>{isSubmitting ? "Sending Inquiry..." : "Submit Project Inquiry"}</span>
                     <Send className="w-3.5 h-3.5 text-white/80" />
@@ -300,7 +300,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ hideHeroHeader =
                 href="https://wa.me/919074104372?text=Hi%20Arkanet%20Team,%20I'd%20like%20to%20discuss%20a%20project!"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2.5 bg-[#202B61] hover:bg-[#161e47] text-white font-bold text-xs sm:text-sm py-3 px-5 rounded-xl transition-all cursor-pointer shadow-sm hover:shadow-md"
+                className="w-full inline-flex items-center justify-center gap-2.5 bg-[#202B61] hover:bg-[#202B61] text-white font-bold text-xs sm:text-sm py-3 px-5 rounded-xl transition-all cursor-pointer shadow-sm hover:shadow-md"
               >
                 <MessageCircle className="w-4 h-4 text-emerald-400 shrink-0" />
                 <span>Chat on WhatsApp (+91 90741 04372)</span>

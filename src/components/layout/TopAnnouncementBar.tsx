@@ -29,7 +29,7 @@ export const TopAnnouncementBar: React.FC<TopAnnouncementBarProps> = ({ onOpenBo
   if (!isVisible) return null;
 
   return (
-    <div className="bg-[#151E48] text-white text-xs sm:text-sm py-2 px-4 sm:px-8 lg:px-12 relative z-50 transition-all font-sans">
+    <div className="bg-[#202B61] text-white text-xs sm:text-sm py-2 px-4 sm:px-8 lg:px-12 relative z-50 transition-all font-sans">
       <div className="max-w-[1400px] mx-auto flex items-center justify-center gap-2 text-center">
         <span className="text-slate-200">Now booking Q1 project slots, get a free scope call</span>
         <button

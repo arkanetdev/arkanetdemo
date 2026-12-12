@@ -190,7 +190,7 @@ export const FeaturedWorkModal: React.FC<FeaturedWorkModalProps> = ({
                 onClose();
                 onOpenContact();
               }}
-              className="inline-flex items-center justify-center gap-1.5 px-6 py-2.5 rounded-[4px] bg-[#202B61] text-white hover:bg-[#151E48] text-xs font-bold shadow-xs transition-colors cursor-pointer w-full sm:w-auto"
+              className="inline-flex items-center justify-center gap-1.5 px-6 py-2.5 rounded-[4px] bg-[#202B61] text-white hover:bg-[#202B61] text-xs font-bold shadow-xs transition-colors cursor-pointer w-full sm:w-auto"
             >
               <span>Request Custom Build</span>
               <ArrowUpRight className="w-3.5 h-3.5" />

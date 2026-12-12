@@ -91,7 +91,7 @@ export const BlogFeed: React.FC<BlogFeedProps> = ({ onSelectArticle }) => {
           <button
             type="button"
             onClick={handleLoadMore}
-            className="bg-[#202B61] hover:bg-[#161e47] text-white font-bold text-sm px-8 py-3.5 rounded-full shadow-md hover:shadow-xl transition-all cursor-pointer inline-flex items-center gap-2"
+            className="bg-[#202B61] hover:bg-[#202B61] text-white font-bold text-sm px-8 py-3.5 rounded-full shadow-md hover:shadow-xl transition-all cursor-pointer inline-flex items-center gap-2"
           >
             <span>Load more</span>
           </button>

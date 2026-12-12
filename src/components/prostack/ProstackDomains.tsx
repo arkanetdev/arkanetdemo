@@ -227,7 +227,7 @@ export const ProstackDomains: React.FC = () => {
                   type="button"
                   onClick={handleNext}
                   aria-label="Next domain"
-                  className="w-10 h-10 rounded-[3px] bg-[#202B61] text-white hover:bg-[#151E48] flex items-center justify-center transition-colors cursor-pointer active:scale-95 shadow-sm"
+                  className="w-10 h-10 rounded-[3px] bg-[#202B61] text-white hover:bg-[#202B61] flex items-center justify-center transition-colors cursor-pointer active:scale-95 shadow-sm"
                 >
                   <ArrowRight className="w-4 h-4 stroke-[2]" />
                 </button>

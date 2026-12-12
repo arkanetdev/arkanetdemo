@@ -34,7 +34,7 @@ export function AboutWhoWeAre() {
   return (
     <section
       id="about-story"
-      className="relative w-full bg-[#151E48] text-white text-left select-none border-t border-b border-[#253272] overflow-hidden font-sans antialiased scroll-mt-28 sm:scroll-mt-36"
+      className="relative w-full bg-[#202B61] text-white text-left select-none border-t border-b border-[#253272] overflow-hidden font-sans antialiased scroll-mt-28 sm:scroll-mt-36"
     >
       <div className="relative max-w-[1400px] w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-16 items-center">
         {/* ── LEFT: story ── */}

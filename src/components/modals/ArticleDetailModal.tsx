@@ -278,7 +278,7 @@ export const ArticleDetailModal: React.FC<ArticleDetailModalProps> = ({
                           <button
                             type="button"
                             onClick={handleNextArticle}
-                            className="group inline-flex items-center gap-2 bg-[#202B61] hover:bg-[#161e47] text-white px-5 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider transition-all duration-200 cursor-pointer shadow-sm"
+                            className="group inline-flex items-center gap-2 bg-[#202B61] hover:bg-[#202B61] text-white px-5 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider transition-all duration-200 cursor-pointer shadow-sm"
                           >
                             <span>Read Next Article</span>
                             <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />

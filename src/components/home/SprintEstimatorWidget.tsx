@@ -395,7 +395,7 @@ export const SprintEstimatorWidget: React.FC<SprintEstimatorWidgetProps> = ({ on
               <button
                 type="button"
                 onClick={onOpenBooking}
-                className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 bg-[#202B61] hover:bg-[#161e47] text-white font-bold text-xs uppercase tracking-wider py-3.5 px-6 rounded-[4px] transition-all cursor-pointer shadow-sm hover:shadow-md"
+                className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 bg-[#202B61] hover:bg-[#202B61] text-white font-bold text-xs uppercase tracking-wider py-3.5 px-6 rounded-[4px] transition-all cursor-pointer shadow-sm hover:shadow-md"
               >
                 <span>Request Architecture Scoping Call</span>
                 <ArrowRight className="w-4 h-4 text-emerald-400" />

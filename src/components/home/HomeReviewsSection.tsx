@@ -147,7 +147,7 @@ export const HomeReviewsSection: React.FC = () => {
                     key={review.id}
                     className={`w-[290px] sm:w-[330px] lg:w-[360px] shrink-0 rounded-[4px] p-7 sm:p-8 flex flex-col justify-between transition-all duration-300 ${
                       isDark
-                        ? "bg-[#151E48] text-white shadow-[0_16px_40px_rgba(21,30,72,0.25)] border border-[#253272]"
+                        ? "bg-[#202B61] text-white shadow-[0_16px_40px_rgba(21,30,72,0.25)] border border-[#253272]"
                         : "bg-white text-[#202B61] shadow-[0_8px_30px_rgba(0,0,0,0.04)] border border-slate-200/90 hover:shadow-[0_12px_36px_rgba(32,43,97,0.08)]"
                     }`}
                     style={{ scrollSnapAlign: "start" }}

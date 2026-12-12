@@ -93,7 +93,7 @@ export const ApplicationHero: React.FC = () => {
           </div>
 
           {/* Card 3: Deep Navy Client Trust Card */}
-          <div className="lg:col-span-4 rounded-[28px] bg-[#151E48] border border-[#253272] text-white p-7 sm:p-8 flex flex-col justify-between shadow-[0_20px_45px_rgba(21,30,72,0.18)] min-h-[280px] sm:min-h-[300px]">
+          <div className="lg:col-span-4 rounded-[28px] bg-[#202B61] border border-[#253272] text-white p-7 sm:p-8 flex flex-col justify-between shadow-[0_20px_45px_rgba(21,30,72,0.18)] min-h-[280px] sm:min-h-[300px]">
             <div>
               <p className="font-sans text-xs sm:text-[13px] text-white/80 font-normal leading-relaxed text-pretty">
                 We delivered 50+ projects worldwide, helping service-based companies secure more clients.

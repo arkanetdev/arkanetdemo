@@ -206,7 +206,7 @@ export const ApplicationSpotlight: React.FC<ApplicationSpotlightProps> = ({ onSe
           <div>
             <a
               href="#directory"
-              className="inline-flex items-center justify-center px-7 py-3 rounded-full bg-[#202B61] text-white hover:bg-[#151E48] font-sans font-semibold text-xs sm:text-sm tracking-tight shadow-sm hover:shadow-md active:scale-95 transition-all cursor-pointer"
+              className="inline-flex items-center justify-center px-7 py-3 rounded-full bg-[#202B61] text-white hover:bg-[#202B61] font-sans font-semibold text-xs sm:text-sm tracking-tight shadow-sm hover:shadow-md active:scale-95 transition-all cursor-pointer"
             >
               Explore all Case Studies
             </a>

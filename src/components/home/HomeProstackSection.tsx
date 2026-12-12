@@ -110,10 +110,10 @@ export const HomeProstackSection: React.FC<HomeProstackSectionProps> = () => {
             href="https://prostack.arkanet.ae/"
             target="_blank"
             rel="noopener noreferrer"
-            className="group inline-flex items-center gap-2 font-sans text-xs sm:text-sm font-semibold text-[#202B61] hover:text-[#1740b3] transition-colors"
+            className="group inline-flex items-center gap-2 font-sans text-xs sm:text-sm font-semibold text-[#202B61] hover:text-[#202B61] transition-colors"
           >
             <span>Explore Prostack</span>
-            <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform text-[#202B61] group-hover:text-[#1740b3]" />
+            <ArrowRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform text-[#202B61] group-hover:text-[#202B61]" />
           </a>
         </div>
 

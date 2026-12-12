@@ -22,7 +22,7 @@ export const Footer: React.FC<FooterProps> = ({
   return (
     <footer
       className={`gutter-x relative text-white py-14 sm:py-16 overflow-hidden select-none border-t border-[#253272] ${
-        bgColor && bgColor !== "bg-white" ? bgColor : "bg-[#151E48]"
+        bgColor && bgColor !== "bg-white" ? bgColor : "bg-[#202B61]"
       }`}
     >
       <div className="w-full max-w-[1400px] mx-auto relative z-10 text-left font-sans">
@@ -172,10 +172,10 @@ export const Footer: React.FC<FooterProps> = ({
                 <button
                   type="button"
                   onClick={onOpenBooking}
-                  className="w-full inline-flex items-center justify-center gap-1.5 bg-white hover:bg-slate-100 text-[#151E48] text-xs font-bold py-2.5 px-4 rounded-[4px] transition-all shadow-sm hover:shadow-md cursor-pointer"
+                  className="w-full inline-flex items-center justify-center gap-1.5 bg-white hover:bg-slate-100 text-[#202B61] text-xs font-bold py-2.5 px-4 rounded-[4px] transition-all shadow-sm hover:shadow-md cursor-pointer"
                 >
                   <span>Submit a Brief</span>
-                  <ArrowUpRight className="w-3.5 h-3.5 text-[#151E48]" />
+                  <ArrowUpRight className="w-3.5 h-3.5 text-[#202B61]" />
                 </button>
 
                 <a

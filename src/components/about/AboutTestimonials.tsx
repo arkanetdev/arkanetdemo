@@ -93,7 +93,7 @@ export function AboutTestimonials() {
   return (
     <section className="w-full py-16 sm:py-20 lg:py-24 px-4 sm:px-8 lg:px-12 bg-white border-b border-slate-200/80 text-left select-none font-sans">
       <div className="max-w-[1400px] mx-auto">
-        <div className="relative w-full bg-[#151E48] text-white rounded-2xl p-8 sm:p-12 lg:p-16 border border-[#253272] shadow-sm flex flex-col justify-between min-h-[360px] sm:min-h-[380px]">
+        <div className="relative w-full bg-[#202B61] text-white rounded-2xl p-8 sm:p-12 lg:p-16 border border-[#253272] shadow-sm flex flex-col justify-between min-h-[360px] sm:min-h-[380px]">
           
           {/* Top Quote Content */}
           <div className="relative z-10 w-full max-w-4xl my-auto">

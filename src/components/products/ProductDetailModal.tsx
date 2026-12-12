@@ -295,7 +295,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                     href={product.purchaseUrl || product.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-[4px] bg-[#202B61] hover:bg-[#151E48] text-white font-heading font-bold text-xs sm:text-sm transition-all shadow-xs text-center cursor-pointer"
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-[4px] bg-[#202B61] hover:bg-[#202B61] text-white font-heading font-bold text-xs sm:text-sm transition-all shadow-xs text-center cursor-pointer"
                   >
                     <span>Buy License &amp; Deploy</span>
                     <ArrowUpRight className="w-4 h-4" />
@@ -389,7 +389,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                   href={product.purchaseUrl || product.liveUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-5 py-2 rounded-[4px] bg-[#202B61] hover:bg-[#151E48] text-white font-bold text-xs shadow-xs transition-colors"
+                  className="inline-flex items-center gap-1.5 px-5 py-2 rounded-[4px] bg-[#202B61] hover:bg-[#202B61] text-white font-bold text-xs shadow-xs transition-colors"
                 >
                   <span>Buy &amp; Deploy</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />

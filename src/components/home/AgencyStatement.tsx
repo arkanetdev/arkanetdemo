@@ -103,7 +103,7 @@ export const AgencyStatement: React.FC<AgencyStatementProps> = ({ onOpenBooking 
   return (
     <section
       id="what-is-arkanet"
-      className="relative w-full bg-[#151E48] text-white px-4 sm:px-8 lg:px-12 py-12 sm:py-14 lg:py-16 select-none border-t border-b border-[#253272] font-sans antialiased overflow-hidden scroll-mt-24"
+      className="relative w-full bg-[#202B61] text-white px-4 sm:px-8 lg:px-12 py-12 sm:py-14 lg:py-16 select-none border-t border-b border-[#253272] font-sans antialiased overflow-hidden scroll-mt-24"
     >
       <div className="max-w-[1400px] w-full mx-auto space-y-8 sm:space-y-10">
         
@@ -123,7 +123,7 @@ export const AgencyStatement: React.FC<AgencyStatementProps> = ({ onOpenBooking 
             <Link
               key={item.id}
               href={item.href}
-              className="group flex flex-col items-start outline-none focus-visible:ring-2 focus-visible:ring-white/70 focus-visible:ring-offset-4 focus-visible:ring-offset-[#151E48] rounded-sm"
+              className="group flex flex-col items-start outline-none focus-visible:ring-2 focus-visible:ring-white/70 focus-visible:ring-offset-4 focus-visible:ring-offset-[#202B61] rounded-sm"
             >
               {/* Minimalist Linear Icon */}
               <div className="mb-3 sm:mb-3.5">

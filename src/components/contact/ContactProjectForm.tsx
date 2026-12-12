@@ -20,7 +20,7 @@ export const ContactProjectForm: React.FC = () => {
   };
 
   return (
-    <section className="relative w-full py-12 sm:py-16 px-4 sm:px-8 lg:px-12 bg-[#151E48] text-white border-t border-b border-[#253272] text-left select-none overflow-hidden font-sans">
+    <section className="relative w-full py-12 sm:py-16 px-4 sm:px-8 lg:px-12 bg-[#202B61] text-white border-t border-b border-[#253272] text-left select-none overflow-hidden font-sans">
       <div className="max-w-[1400px] mx-auto space-y-6 sm:space-y-8">
         {/* Section Header */}
         <div className="w-full text-left space-y-1.5 max-w-3xl pb-4 border-b border-white/10">
@@ -33,16 +33,16 @@ export const ContactProjectForm: React.FC = () => {
         </div>
 
         {submitted ? (
-          <div className="bg-white rounded-[4px] border border-slate-200 p-8 sm:p-12 text-center max-w-xl mx-auto space-y-4 shadow-xl text-[#151E48]">
+          <div className="bg-white rounded-[4px] border border-slate-200 p-8 sm:p-12 text-center max-w-xl mx-auto space-y-4 shadow-xl text-[#202B61]">
             <div className="w-14 h-14 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto border border-emerald-200 shadow-none">
               <CheckCircle2 className="w-7 h-7 text-emerald-600" />
             </div>
             <div className="space-y-1.5">
-              <h3 className="font-heading font-extrabold text-2xl text-[#151E48]">
+              <h3 className="font-heading font-extrabold text-2xl text-[#202B61]">
                 Project Details Received
               </h3>
               <p className="font-sans text-xs sm:text-sm text-[#202B61]/85 leading-relaxed">
-                Thank you, <span className="font-semibold text-[#151E48]">{formData.name}</span>. Our solutions team has received your project details and will follow up with <span className="font-semibold text-[#151E48]">{formData.email}</span> shortly.
+                Thank you, <span className="font-semibold text-[#202B61]">{formData.name}</span>. Our solutions team has received your project details and will follow up with <span className="font-semibold text-[#202B61]">{formData.email}</span> shortly.
               </p>
             </div>
             <div className="pt-2">
@@ -59,19 +59,19 @@ export const ContactProjectForm: React.FC = () => {
                     message: "",
                   });
                 }}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[4px] bg-[#151E48] hover:bg-[#202B61] text-xs font-bold text-white transition-colors cursor-pointer shadow-none"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[4px] bg-[#202B61] hover:bg-[#202B61] text-xs font-bold text-white transition-colors cursor-pointer shadow-none"
               >
                 <span>Submit another project</span>
               </button>
             </div>
           </div>
         ) : (
-          <div className="w-full bg-white rounded-[4px] border border-slate-200/90 p-6 sm:p-8 lg:p-10 shadow-2xl text-[#151E48]">
+          <div className="w-full bg-white rounded-[4px] border border-slate-200/90 p-6 sm:p-8 lg:p-10 shadow-2xl text-[#202B61]">
             <form onSubmit={handleSubmit} className="space-y-6">
               {/* 1. Contact Information */}
               <div className="space-y-3.5">
                 <div className="flex items-center justify-between pb-2 border-b border-slate-200">
-                  <label className="block font-sans text-xs font-bold uppercase tracking-wider text-[#151E48]">
+                  <label className="block font-sans text-xs font-bold uppercase tracking-wider text-[#202B61]">
                     Contact Information
                   </label>
                   <span className="text-[11px] font-semibold text-slate-400">
@@ -81,7 +81,7 @@ export const ContactProjectForm: React.FC = () => {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
                   <div className="space-y-1.5">
-                    <label className="block font-sans text-xs font-bold text-[#151E48]">
+                    <label className="block font-sans text-xs font-bold text-[#202B61]">
                       Your Name <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -90,12 +90,12 @@ export const ContactProjectForm: React.FC = () => {
                       placeholder="e.g. Alexander Wright"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-[4px] border border-slate-300 text-xs sm:text-sm text-[#151E48] placeholder-slate-400 focus:outline-none focus:border-[#151E48] transition-colors"
+                      className="w-full px-3.5 py-2.5 rounded-[4px] border border-slate-300 text-xs sm:text-sm text-[#202B61] placeholder-slate-400 focus:outline-none focus:border-[#202B61] transition-colors"
                     />
                   </div>
 
                   <div className="space-y-1.5">
-                    <label className="block font-sans text-xs font-bold text-[#151E48]">
+                    <label className="block font-sans text-xs font-bold text-[#202B61]">
                       Email Address <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -104,12 +104,12 @@ export const ContactProjectForm: React.FC = () => {
                       placeholder="e.g. alex@company.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-[4px] border border-slate-300 text-xs sm:text-sm text-[#151E48] placeholder-slate-400 focus:outline-none focus:border-[#151E48] transition-colors"
+                      className="w-full px-3.5 py-2.5 rounded-[4px] border border-slate-300 text-xs sm:text-sm text-[#202B61] placeholder-slate-400 focus:outline-none focus:border-[#202B61] transition-colors"
                     />
                   </div>
 
                   <div className="space-y-1.5">
-                    <label className="block font-sans text-xs font-bold text-[#151E48]">
+                    <label className="block font-sans text-xs font-bold text-[#202B61]">
                       Phone Number
                     </label>
                     <input
@@ -117,12 +117,12 @@ export const ContactProjectForm: React.FC = () => {
                       placeholder="e.g. +971 50 123 4567"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-[4px] border border-slate-300 text-xs sm:text-sm text-[#151E48] placeholder-slate-400 focus:outline-none focus:border-[#151E48] transition-colors"
+                      className="w-full px-3.5 py-2.5 rounded-[4px] border border-slate-300 text-xs sm:text-sm text-[#202B61] placeholder-slate-400 focus:outline-none focus:border-[#202B61] transition-colors"
                     />
                   </div>
 
                   <div className="space-y-1.5">
-                    <label className="block font-sans text-xs font-bold text-[#151E48]">
+                    <label className="block font-sans text-xs font-bold text-[#202B61]">
                       Company / Organization
                     </label>
                     <input
@@ -130,7 +130,7 @@ export const ContactProjectForm: React.FC = () => {
                       placeholder="e.g. Acme Innovations"
                       value={formData.company}
                       onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-[4px] border border-slate-300 text-xs sm:text-sm text-[#151E48] placeholder-slate-400 focus:outline-none focus:border-[#151E48] transition-colors"
+                      className="w-full px-3.5 py-2.5 rounded-[4px] border border-slate-300 text-xs sm:text-sm text-[#202B61] placeholder-slate-400 focus:outline-none focus:border-[#202B61] transition-colors"
                     />
                   </div>
                 </div>
@@ -139,7 +139,7 @@ export const ContactProjectForm: React.FC = () => {
               {/* 2. Primary Service */}
               <div className="space-y-3.5">
                 <div className="flex items-center justify-between pb-2 border-b border-slate-200">
-                  <label className="block font-sans text-xs font-bold uppercase tracking-wider text-[#151E48]">
+                  <label className="block font-sans text-xs font-bold uppercase tracking-wider text-[#202B61]">
                     Primary Engineering Focus
                   </label>
                   <span className="text-[11px] font-semibold text-slate-400">
@@ -164,8 +164,8 @@ export const ContactProjectForm: React.FC = () => {
                         onClick={() => setFormData({ ...formData, service })}
                         className={`p-3 rounded-[4px] text-xs font-semibold text-center transition-all cursor-pointer border ${
                           isSelected
-                            ? "bg-[#151E48] text-white border-[#151E48] shadow-xs"
-                            : "bg-slate-50 text-[#151E48] border-slate-200 hover:border-slate-300 hover:bg-slate-100"
+                            ? "bg-[#202B61] text-white border-[#202B61] shadow-xs"
+                            : "bg-slate-50 text-[#202B61] border-slate-200 hover:border-slate-300 hover:bg-slate-100"
                         }`}
                       >
                         {service}
@@ -178,7 +178,7 @@ export const ContactProjectForm: React.FC = () => {
               {/* 3. Project Scope & Architecture Notes */}
               <div className="space-y-3.5">
                 <div className="flex items-center justify-between pb-2 border-b border-slate-200">
-                  <label className="block font-sans text-xs font-bold uppercase tracking-wider text-[#151E48]">
+                  <label className="block font-sans text-xs font-bold uppercase tracking-wider text-[#202B61]">
                     Project Overview &amp; Specifications
                   </label>
                   <span className="text-[11px] font-semibold text-slate-400">
@@ -192,7 +192,7 @@ export const ContactProjectForm: React.FC = () => {
                   placeholder="Provide an overview of what you are aiming to build, key objectives, existing tech stack, and any target milestones..."
                   value={formData.message}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  className="w-full px-3.5 py-3 rounded-[4px] border border-slate-300 text-xs sm:text-sm text-[#151E48] placeholder-slate-400 focus:outline-none focus:border-[#151E48] transition-colors resize-y leading-relaxed"
+                  className="w-full px-3.5 py-3 rounded-[4px] border border-slate-300 text-xs sm:text-sm text-[#202B61] placeholder-slate-400 focus:outline-none focus:border-[#202B61] transition-colors resize-y leading-relaxed"
                 />
               </div>
 
@@ -204,7 +204,7 @@ export const ContactProjectForm: React.FC = () => {
 
                 <button
                   type="submit"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-[4px] bg-[#151E48] hover:bg-[#202B61] text-white font-sans font-bold text-xs sm:text-sm transition-all cursor-pointer shadow-md hover:shadow-lg active:scale-98"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-[4px] bg-[#202B61] hover:bg-[#202B61] text-white font-sans font-bold text-xs sm:text-sm transition-all cursor-pointer shadow-md hover:shadow-lg active:scale-98"
                 >
                   <Send className="w-4 h-4 text-emerald-400" />
                   <span>Submit Project For Review</span>

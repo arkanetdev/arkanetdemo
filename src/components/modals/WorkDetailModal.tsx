@@ -231,7 +231,7 @@ export const WorkDetailModal: React.FC<WorkDetailModalProps> = ({
                         href={details.liveUrl || currentProject.liveUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#202B61] hover:bg-[#18214d] text-white text-xs sm:text-sm font-semibold transition-all shadow-sm shrink-0"
+                        className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#202B61] hover:bg-[#202B61] text-white text-xs sm:text-sm font-semibold transition-all shadow-sm shrink-0"
                       >
                         <span>Visit Live Site</span>
                         <ExternalLink className="w-3.5 h-3.5" />
@@ -401,7 +401,7 @@ export const WorkDetailModal: React.FC<WorkDetailModalProps> = ({
                     <button
                       type="button"
                       onClick={handleNextProject}
-                      className="group inline-flex items-center gap-3 bg-[#202B61] hover:bg-[#161e47] text-white px-7 py-3.5 rounded-xl font-bold uppercase tracking-wider text-xs transition-all duration-200 cursor-pointer shadow-md hover:shadow-lg"
+                      className="group inline-flex items-center gap-3 bg-[#202B61] hover:bg-[#202B61] text-white px-7 py-3.5 rounded-xl font-bold uppercase tracking-wider text-xs transition-all duration-200 cursor-pointer shadow-md hover:shadow-lg"
                     >
                       <span>Next Project: {nextProject.title}</span>
                       <ArrowRight className="w-4 h-4 text-white group-hover:translate-x-1 transition-transform" />

@@ -32,6 +32,14 @@ export const HeroSection: React.FC<HeroSectionProps> = () => {
         style={{ WebkitBackdropFilter: "blur(12px)" }}
       />
 
+      {/* ── VERY LIGHT FLOWING LINE RIBBONS (full hero) ── */}
+      <img
+        src="/assets/images/bg/home-hero-pattern.svg"
+        alt=""
+        aria-hidden="true"
+        className="absolute inset-0 z-[6] w-full h-full object-cover pointer-events-none"
+      />
+
       {/* ── PURE EDITORIAL HEADLINE & SUBTITLE (ZERO MICRO-ELEMENTS, ZERO WAVES, ZERO CLUTTER) ── */}
       <div className="relative z-10 w-full max-w-[1400px] mx-auto text-center flex flex-col items-center justify-center pointer-events-none px-4 sm:px-8">
         <h1 className="hero-h1 text-[#202B61] text-center max-w-5xl sm:max-w-6xl mx-auto drop-shadow-[0_2px_20px_rgba(32,43,97,0.06)] leading-[1.12]">

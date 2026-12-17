@@ -144,6 +144,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenBooking }) => {
   const aiItems = [
     { label: "Applied AI & ML", href: "/capabilities/applied-ai-ml", icon: Brain, color: "text-[#202B61]", glow: "rgba(32,43,97,0.12)" },
     { label: "Conversational AI & Agents", href: "/capabilities/ai-chatbot-automation", icon: Bot, color: "text-[#202B61]", glow: "rgba(32,43,97,0.12)" },
+    { label: "AI Digital Workforce", href: "/capabilities/ai-digital-workforce", icon: Bot, color: "text-[#202B61]", glow: "rgba(32,43,97,0.12)" },
     { label: "Multilingual AI Solutions", href: "/capabilities/multilingual-ai-solutions", icon: Globe, color: "text-[#202B61]", glow: "rgba(32,43,97,0.12)" },
     { label: "Data Engineering", href: "/capabilities/data-engineering", icon: Database, color: "text-[#202B61]", glow: "rgba(32,43,97,0.12)" },
     { label: "Voice AI & IVR Systems", href: "/capabilities/voice-ai-ivr-systems", icon: PhoneCall, color: "text-[#202B61]", glow: "rgba(32,43,97,0.12)" },

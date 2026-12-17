@@ -1,7 +1,7 @@
 /**
  * CAPABILITIES_DATA - Comprehensive Services & Capabilities Catalog
  * Grounded in Arkanet Technologies Services & Capabilities Specification
- * (34 services across 6 practice areas + technology stack)
+ * (35 services across 6 practice areas + technology stack)
  */
 
 export interface CapabilityDetail {
@@ -767,10 +767,81 @@ export const CAPABILITIES_DATA: Record<string, CapabilityDetail> = {
 
 
   // ═══════════════════════════════════════════════════════════════
-  // PRACTICE 2: ARTIFICIAL INTELLIGENCE (8 Services)
+  // PRACTICE 2: ARTIFICIAL INTELLIGENCE (9 Services)
   // ═══════════════════════════════════════════════════════════════
 
   // 2.1 Applied AI & ML
+  "ai-digital-workforce": {
+    "slug": "ai-digital-workforce",
+    "badge": "ARTIFICIAL INTELLIGENCE",
+    "title": "AI Digital Workforce",
+    "highlightText": "for everyday operations",
+    "subtitle": "AI assistants update records, schedule follow-ups and flag exceptions for your team across the tools you already use.",
+    "section2Headline": "Which tasks should AI handle?",
+    "section2Subtitle": "Start with one recurring task. We map each step with your team, agree on approval rules and test the assistant against past cases before it handles live work.",
+    "heroImages": {
+      "left": "/assets/images/capabilities/crm-service.webp",
+      "center": "/assets/images/capabilities/applied-ai-ml-hero-bg.jpg",
+      "right": "/assets/images/capabilities/crm-pipeline.webp"
+    },
+    "highlights": [
+      {
+        "icon": "Bot",
+        "title": "Role-based assistants",
+        "desc": "Give each assistant a specific job and access only to the records it needs."
+      },
+      {
+        "icon": "Workflow",
+        "title": "Connected tools",
+        "desc": "Move details from WhatsApp and email into your calendar, CRM or ERP."
+      },
+      {
+        "icon": "UserCheck",
+        "title": "Human approvals",
+        "desc": "Pause payments, discounts and sensitive changes until an authorised person approves."
+      },
+      {
+        "icon": "History",
+        "title": "Activity history",
+        "desc": "Review the source request, each action and who approved it."
+      }
+    ],
+    "featureSectionHeadline": "Four workflows to start with",
+    "featureSectionSubtitle": "Choose the process where your team spends the most time copying information or chasing updates.",
+    "featureRows": [
+      {
+        "title": "Reception and scheduling",
+        "description": "A customer asks for a booking on WhatsApp. The assistant checks the calendar, offers available times and adds the confirmed appointment to the customer record.",
+        "image": "/assets/images/capabilities/ai-chatbot-automation-1.jpg",
+        "imagePosition": "left"
+      },
+      {
+        "title": "Sales and marketing",
+        "description": "When a shopper asks about a product, the assistant checks stock, records the enquiry in your CRM and drafts a personalised follow-up for the sales team.",
+        "image": "/assets/images/capabilities/crm-pipeline.webp",
+        "imagePosition": "right"
+      },
+      {
+        "title": "Finance and purchasing",
+        "description": "The assistant compares an invoice with its purchase order. If the totals differ, it highlights the disputed lines and sends both documents to finance for review.",
+        "image": "/assets/images/capabilities/automation-rules-compliance-cards.png",
+        "imagePosition": "left"
+      },
+      {
+        "title": "HR and operations",
+        "description": "When HR confirms a start date, the assistant schedules orientation, assigns equipment requests to IT and alerts the manager if a task falls behind.",
+        "image": "/assets/images/capabilities/business-automation-4.jpg",
+        "imagePosition": "right"
+      }
+    ],
+    "techShowcase": {
+      "badge": "INTEGRATIONS",
+      "title": "Connect your existing systems",
+      "description": "We select the AI model and integrations around your data requirements. A pilot lets your team review results, adjust permissions and decide which tasks to automate next.",
+      "image": "/assets/images/capabilities/crm-automation.webp"
+    },
+    "finalCtaText": "Build Your AI Workforce"
+  },
   "applied-ai-ml": {
     slug: "applied-ai-ml",
     bgImage: "/assets/images/capabilities/applied-ai-ml-hero-bg.jpg",

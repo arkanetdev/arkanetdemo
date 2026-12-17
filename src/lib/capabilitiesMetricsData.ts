@@ -1,4 +1,9 @@
 export const PRACTICE_METRICS: Record<string, Array<{ stat: string; label: string; desc: string }>> = {
+  "ai-digital-workforce": [
+    { stat: "Cycle time", label: "Time per request", desc: "Compare turnaround times before and during the pilot." },
+    { stat: "Exceptions", label: "Cases needing review", desc: "Identify which requests need human judgement and why." },
+    { stat: "Accuracy", label: "Correctly completed tasks", desc: "Check a sample of completed tasks against the original requests." },
+  ],
   "crm": [
     {
       stat: "Win rate",
@@ -122,6 +127,7 @@ export const DEFAULT_METRICS = [
 ];
 
 export const PRACTICE_TECH: Record<string, string[]> = {
+  "ai-digital-workforce": ["OpenAI", "Claude", "Gemini", "LangGraph", "n8n", "FastAPI", "PostgreSQL", "Python"],
   "crm": ["Salesforce", "HubSpot", "Dynamics 365", "Zoho CRM", "WhatsApp Business", "Power BI", "REST APIs"],
   "graphic-design": [
     "Figma",

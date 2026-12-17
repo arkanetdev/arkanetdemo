@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import {
+  Bot,
   Code2,
   Smartphone,
   Cpu,
@@ -50,6 +51,14 @@ const PRACTICES: CapabilityPractice[] = [
     description: "Custom fine-tuned LLMs, predictive intelligence pipelines, and proprietary AI agents deployed securely on private enterprise data lakes.",
     highlight: "Custom Models & Real-Time Inference",
     icon: Cpu,
+  },
+  {
+    slug: "ai-digital-workforce",
+    title: "AI Digital Workforce",
+    category: "Artificial Intelligence",
+    description: "Connect inboxes, calendars and business systems with AI assistants that handle routine tasks and route exceptions to your team.",
+    highlight: "Workflow automation / Human approvals",
+    icon: Bot,
   },
   {
     slug: "cloud-devops-hosting",
